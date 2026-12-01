@@ -4,7 +4,7 @@ version = "23.1.0-r1";
 filename = "asterisk-23.1.0-r1.apk";
 depends = [ "jansson4" "libc" "libcap" "libedit" "libopenssl3" "libsqlite3-0" "libstdcpp6" "libuuid1" "libxml2-16" "zlib" ];
 provides = [ "asterisk-any" ];
-sha256 = "eb84cba84af37fdbc7ec2acc8aa6316b5db9df1a482e69c63bc4952dbe273c6a";
+sha256 = "bc94cdc82f5247c475dccc901c72c5d9022b48b1d7cba52d03383a655eeae810";
 };
 asterisk-app-adsiprog = {
 version = "23.1.0-r1";
@@ -1215,7 +1215,7 @@ version = "23.1.0-r1";
 filename = "asterisk-func-version-23.1.0-r1.apk";
 depends = [ "asterisk" "libc" ];
 provides = [ "asterisk-func-version-any" ];
-sha256 = "0478f749d198fffe7c9edb73dc66bf0f5105d72e32936e68b99581e90182d3fb";
+sha256 = "dd638850664cc3ebf9d66473240ed0eab2e4d07edde29a8df3ba03971ebc3da7";
 };
 asterisk-func-vmcount = {
 version = "23.1.0-r1";
@@ -3665,7 +3665,7 @@ version = "1.10.20140304-r6";
 filename = "gsm-utils-1.10.20140304-r6.apk";
 depends = [ "gsmlib" "libc" ];
 provides = [ "gsm-utils-any" ];
-sha256 = "3c820f8f67f8a48d719f6934fba85982cd022e0d6b0031849cd1c5f20c828d9d";
+sha256 = "5496f80808cf80da238ba0ce4036f2bf0bf98254330e37b0a72f19538bcf2866";
 };
 gsmlib = {
 version = "1.10.20140304-r6";
@@ -5359,21 +5359,21 @@ version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libatomic1" "libc" "libpthread" "librt" "libsrtp2-1" ];
 provides = [ "rtpproxy-any" ];
-sha256 = "394b7efbe88734c0b0f50f13c61f27462073e88883c24958392db02ec37fdd15";
+sha256 = "e7fc44d715f32b40f96bed0a6ddde6cf8062581ed2670632af13ad7be0246ae2";
 };
 rtpproxy-mod-acct-csv = {
 version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-mod-acct-csv-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libc" "rtpproxy" ];
 provides = [ "rtpproxy-mod-acct-csv-any" ];
-sha256 = "ff30c12c8df986d4622ea2cf557f40a0806fdee8455869170c4a6e0ab685c74f";
+sha256 = "fa9e1ca0e840146506d77d11033da1dfa64a7f3bd4a286f20aba53606b5e6bd1";
 };
 rtpproxy-mod-acct-rtcp-hep = {
 version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-mod-acct-rtcp-hep-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libc" "rtpproxy" ];
 provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-sha256 = "b7d688d4b64bf132cbb905f7d82529a579fc0a877900817f9681d12c1ba79018";
+sha256 = "19c8d80c8bbbc27709bff3286739630f0177854c272e7cc38c89352003e8e469";
 };
 rtpproxy-util-extractaudio = {
 version = "2025.11.04~4909e7b7-r1";
@@ -5403,19 +5403,12 @@ depends = [ "libc" "libpcap1" "libpcre2" ];
 provides = [ "sipgrep-any" ];
 sha256 = "67fb104d52bfd75b55d4ad0c6f129aa62da3c79fa6fc591a1d9f33e48c95d075";
 };
-sipp = {
-version = "3.7.5-r1";
-filename = "sipp-3.7.5-r1.apk";
-depends = [ "libc" "libncurses6" "libpcap1" "libpthread" "libstdcpp6" ];
-provides = [ "sipp-any" ];
-sha256 = "3b6a506c2e905f3b75b8aadeb5db79c6e16040c54759624542243407beb24187";
-};
 siproxd = {
 version = "2025.07.24~0bb5dd4a-r1";
 filename = "siproxd-2025.07.24~0bb5dd4a-r1.apk";
 depends = [ "libc" "libltdl7" "libosip2-15" "libpthread" ];
 provides = [ "siproxd-any" ];
-sha256 = "6e532be71ddf218f14cbef0c0a781f6d1845e2027a81d7af26445ce7fabc4359";
+sha256 = "37b00a0f38ed4ae97da1ed395d0a2cfdc3df67ac041e2f9219a7f65589f289fc";
 };
 siproxd-mod-blacklist = {
 version = "2025.07.24~0bb5dd4a-r1";
