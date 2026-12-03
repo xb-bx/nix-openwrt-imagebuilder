@@ -5359,21 +5359,21 @@ version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libatomic1" "libc" "libpthread" "librt" "libsrtp2-1" ];
 provides = [ "rtpproxy-any" ];
-sha256 = "1a7417f55f929867b58b876bf9f8daff8bf03d195b54741d59711d5f1b17badf";
+sha256 = "d841a8f4a01cee5a72df854168c34560fd6324d545cf8e983911695fecf4f58d";
 };
 rtpproxy-mod-acct-csv = {
 version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-mod-acct-csv-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libc" "rtpproxy" ];
 provides = [ "rtpproxy-mod-acct-csv-any" ];
-sha256 = "88b07df4aa19541b06673b97dc9a427e2c3b20dd0e46a97023312ec0b0bc4931";
+sha256 = "efdbbf6f27a222d5689d321d292789d410867d693b5ea532aca4beb78582275a";
 };
 rtpproxy-mod-acct-rtcp-hep = {
 version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-mod-acct-rtcp-hep-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libc" "rtpproxy" ];
 provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-sha256 = "bdffe21197f5d495459258433c962fd64971e5878a8806e7e59f572899ff7cf4";
+sha256 = "379a26ad0f982a3355a385ec167c3fef8aa9ad52678b8405b0cb6caa1715a165";
 };
 rtpproxy-util-extractaudio = {
 version = "2025.11.04~4909e7b7-r1";

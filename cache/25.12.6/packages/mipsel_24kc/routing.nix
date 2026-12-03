@@ -165,7 +165,7 @@ version = "21.1-r7";
 filename = "cjdns-tests-21.1-r7.apk";
 depends = [ "libc" "libpthread" "librt" ];
 provides = [ "cjdns-tests-any" ];
-sha256 = "bff6f46ce6a3128fe9bf6c40b245a90c624de662c15ce20c401172bc45deffde";
+sha256 = "ac8f46a676e7d33940454c74b4983c1a19b1d784fe710c0a7259903b1c93ea97";
 };
 luci-app-cjdns = {
 version = "1.3-r9";
