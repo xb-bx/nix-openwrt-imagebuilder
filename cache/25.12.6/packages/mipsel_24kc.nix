@@ -1,14 +1,14 @@
 # 25.12.6 package feeds for mipsel_24kc
 {
   sha256sums = {
-hash = "sha256-sbsSRpr7mJRzhweteseh32jOPoBUUMxm0PTkD8CprP8=";
+hash = "sha256-+VlJTe170912GHdSI+ec7fy+7V9gDTp55JiuniCLE0c=";
 name = "mipsel_24kc-sha256sums";
 url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/sha256sums";
 };
   feeds."base" = {
     baseUrl = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/base/";
     sourceInfo = {
-hash = "sha256-uIhfTMNZ6QtZ0SJZVIh6Prs9FqdLQQa6nD1KfZbtzTQ=";
+hash = "sha256-iB3MYuFHQMJ4BxqpKYgbIz2Oydn5O6ZHR7gagkL97Ac=";
 name = "mipsel_24kc-base-packages.adb";
 url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/base/packages.adb";
 };
@@ -17,7 +17,7 @@ url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel
   feeds."luci" = {
     baseUrl = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/luci/";
     sourceInfo = {
-hash = "sha256-5q9GsumXAnuERl414YktV+kWD9dJX337+jZX5c3ZTk8=";
+hash = "sha256-RhHi2Z7ln11vIdABnt5kNOLViPrI90kdJ8ytBsl2Ws4=";
 name = "mipsel_24kc-luci-packages.adb";
 url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/luci/packages.adb";
 };
@@ -26,7 +26,7 @@ url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel
   feeds."packages" = {
     baseUrl = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/packages/";
     sourceInfo = {
-hash = "sha256-RC1YDO6BiimbPkInYNGj1qQsiQ6DKOS4AB0REkUWA5Y=";
+hash = "sha256-9I0hRMMcP6TvbEAJBXBZUlSE7rx2IccYdNErEGKWFog=";
 name = "mipsel_24kc-packages-packages.adb";
 url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/packages/packages.adb";
 };
@@ -35,7 +35,7 @@ url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel
   feeds."routing" = {
     baseUrl = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/routing/";
     sourceInfo = {
-hash = "sha256-Gxy9GfyGNVjh79qhPMBSfEc3JPgCJPPpV2NlK7sBRp8=";
+hash = "sha256-oyavRhqzr0r6kx9LAR76wQjf9Fbr+hyz/9UfCMqVo74=";
 name = "mipsel_24kc-routing-packages.adb";
 url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/routing/packages.adb";
 };
@@ -44,7 +44,7 @@ url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel
   feeds."telephony" = {
     baseUrl = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/telephony/";
     sourceInfo = {
-hash = "sha256-BszqC4WNVgC0h3NaJUCewHpp98eIiqXWvb6GWodRpIA=";
+hash = "sha256-2eY4rMTHPmiDbe1coi0YcCC08V7KUJ+LvJgLkMbs7EI=";
 name = "mipsel_24kc-telephony-packages.adb";
 url = "https://openwrt.tehnotraher.myaddr.tools/releases/25.12.6/packages/mipsel_24kc/telephony/packages.adb";
 };
