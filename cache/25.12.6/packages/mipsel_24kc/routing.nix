@@ -102,7 +102,7 @@ version = "2024.06.11-r2";
 filename = "bmx7-2024.06.11-r2.apk";
 depends = [ "libc" "libiwinfo20230701" "libmbedtls21" "zlib" ];
 provides = [ "bmx7-any" ];
-sha256 = "5a941d305370b86dc6283411d74e281068bba8de934fafd8f0ef27a1c3abd88c";
+sha256 = "e9fd6111f9ec414a08ead5464dc6babe3f2b0478e0236edde588368b98367f79";
 };
 bmx7-iwinfo = {
 version = "2024.06.11-r2";
@@ -158,21 +158,21 @@ version = "21.1-r7";
 filename = "cjdns-21.1-r7.apk";
 depends = [ "dkjson" "kmod-tun" "libc" "libnl-tiny1" "libpthread" "librt" "libuci-lua" "lua-bencode" "lua-sha2" "luasocket" ];
 provides = [ "cjdns-any" ];
-sha256 = "6edfea72011a02fb28776539601d3e7ae250577ad1bfda4220c760cd429f49fb";
+sha256 = "653d4661016cc6ddd0325da17e50deb18257484d3a842f1d4c45dad0b478490c";
 };
 cjdns-tests = {
 version = "21.1-r7";
 filename = "cjdns-tests-21.1-r7.apk";
 depends = [ "libc" "libpthread" "librt" ];
 provides = [ "cjdns-tests-any" ];
-sha256 = "14f8aea6b9a29493c59a64adf2e2ee11fc0765785294536a5acfb017ddf8d57f";
+sha256 = "b5a33673544b62dd2ceb548fdc0990d287663624c030c93f60f1ef0f25438667";
 };
 luci-app-cjdns = {
 version = "1.3-r9";
 filename = "luci-app-cjdns-1.3-r9.apk";
 depends = [ "cjdns" "libc" "luci-base" "luci-compat" ];
 provides = [ "luci-app-cjdns-any" ];
-sha256 = "88b37d1317b242cfff2a161fb567e2e110849a802966c16ba55baa64dab9126a";
+sha256 = "5e2d21b71d6c33f03507a794b94f44722d58e5b80ecb4c3d8db4885ceb0d5fbb";
 };
 mesh11sd = {
 version = "7.3.1-r1";
@@ -186,7 +186,7 @@ version = "1-r8";
 filename = "naywatch-1-r8.apk";
 depends = [ "libc" "owipcalc" ];
 provides = [ "naywatch-any" ];
-sha256 = "936f4e4c2e729f2208b9f86c85bda04464ddac88db90f7ba8935e22f037dd55d";
+sha256 = "ebaf7e3f04b8fe03e632650c8bf40deea05ead75c5a3a26ab88094eced3a9917";
 };
 ndppd = {
 version = "0.2.6-r1";
@@ -214,7 +214,7 @@ version = "2024.06.09~d72be9ad-r3";
 filename = "olsrd-2024.06.09~d72be9ad-r3.apk";
 depends = [ "ip6tables" "iptables" "libc" "libpthread" "libubus20251202" ];
 provides = [ "olsrd-any" ];
-sha256 = "7bc3b6f6565b59e26841100263a91576c6c537e570977e5f1d763c694088b844";
+sha256 = "9b33cbeb1e85d8c8046ac7b8a680394592e78f16e0a9fcea79a627f6029a6dd7";
 };
 olsrd-mod-arprefresh = {
 version = "2024.06.09~d72be9ad-r3";
