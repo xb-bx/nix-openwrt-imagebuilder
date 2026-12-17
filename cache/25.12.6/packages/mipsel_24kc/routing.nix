@@ -158,21 +158,21 @@ version = "21.1-r7";
 filename = "cjdns-21.1-r7.apk";
 depends = [ "dkjson" "kmod-tun" "libc" "libnl-tiny1" "libpthread" "librt" "libuci-lua" "lua-bencode" "lua-sha2" "luasocket" ];
 provides = [ "cjdns-any" ];
-sha256 = "90d8f0b555b7be39cf97511eaa970e63316385450cdbd0e37ac9c91b36f60351";
+sha256 = "33c0dea38028e44d8d36beff3e07ae0e4ce51351026f38198e3f99bac5f9c61d";
 };
 cjdns-tests = {
 version = "21.1-r7";
 filename = "cjdns-tests-21.1-r7.apk";
 depends = [ "libc" "libpthread" "librt" ];
 provides = [ "cjdns-tests-any" ];
-sha256 = "7c0eedb3a8991a88508a527f942111d9eee1c94ef8fa113cfdc198be89d05d86";
+sha256 = "44a336f272641bc65717c115252ede33d585e22c9e97b1dfce957592800e47d3";
 };
 luci-app-cjdns = {
 version = "1.3-r9";
 filename = "luci-app-cjdns-1.3-r9.apk";
 depends = [ "cjdns" "libc" "luci-base" "luci-compat" ];
 provides = [ "luci-app-cjdns-any" ];
-sha256 = "7fba8d9eafca5b5ecc8158b09dfc6865b7c3ddc73318970684a0069bdd6c46c4";
+sha256 = "b982de4c0256e403a67e70e3ec93977be3a97ebf26411a18e59d011111d13e5f";
 };
 mesh11sd = {
 version = "7.3.1-r1";
@@ -186,7 +186,7 @@ version = "1-r8";
 filename = "naywatch-1-r8.apk";
 depends = [ "libc" "owipcalc" ];
 provides = [ "naywatch-any" ];
-sha256 = "78ee805c4db7fe09ecbf5248bbdc0db90df264da42325c039575be4895c0e07a";
+sha256 = "321c0184c32695036a3bff28fd3aa95ea860b3f21d15cf865962872337e698cf";
 };
 ndppd = {
 version = "0.2.6-r1";
@@ -214,7 +214,7 @@ version = "2024.06.09~d72be9ad-r3";
 filename = "olsrd-2024.06.09~d72be9ad-r3.apk";
 depends = [ "ip6tables" "iptables" "libc" "libpthread" "libubus20251202" ];
 provides = [ "olsrd-any" ];
-sha256 = "e289b7d520120693b572c8595440e42a956ee0e4ed695b6dc58f9005800c958e";
+sha256 = "bc1c37061874b33fc6ce2fb6ad001ae5cdd118ed5e0dafba9b25be845fc5accf";
 };
 olsrd-mod-arprefresh = {
 version = "2024.06.09~d72be9ad-r3";
