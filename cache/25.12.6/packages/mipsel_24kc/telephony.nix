@@ -4,7 +4,7 @@ version = "23.1.0-r1";
 filename = "asterisk-23.1.0-r1.apk";
 depends = [ "jansson4" "libc" "libcap" "libedit" "libopenssl3" "libsqlite3-0" "libstdcpp6" "libuuid1" "libxml2-16" "zlib" ];
 provides = [ "asterisk-any" ];
-sha256 = "9b25777b29ea6509fecc8e99ebed1049556edb454e77ce1ea2b6bd7bfc179aad";
+sha256 = "24415923131ecdc4996df7817f5500479b967a1b377997b2a52a4f286484a8cf";
 };
 asterisk-app-adsiprog = {
 version = "23.1.0-r1";
@@ -1215,7 +1215,7 @@ version = "23.1.0-r1";
 filename = "asterisk-func-version-23.1.0-r1.apk";
 depends = [ "asterisk" "libc" ];
 provides = [ "asterisk-func-version-any" ];
-sha256 = "ef91af3654b7dab2a0294b1319d37a27ebc30def0f7932f80b406612820e0a45";
+sha256 = "34188fd0758d8bfa535ac71779a86981e2b7a9e8bf1e9eb9e5b46db573e038ba";
 };
 asterisk-func-vmcount = {
 version = "23.1.0-r1";
@@ -2273,6 +2273,195 @@ filename = "baresip-mod-mixminus-3.16.0-r3.apk";
 depends = [ "baresip" "libc" ];
 provides = [ "baresip-mod-mixminus-any" ];
 sha256 = "94957e04aad15b4fb48df75fd6a62e5883e90ccd3ae1c728d69db301143515b4";
+};
+baresip-mod-mqtt = {
+version = "3.16.0-r3";
+filename = "baresip-mod-mqtt-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libmosquitto" ];
+provides = [ "baresip-mod-mqtt-any" ];
+sha256 = "900b614aa763b02f7facc5dd8bc728e6715f04cd429c2adfe4330f373622ddf7";
+};
+baresip-mod-mwi = {
+version = "3.16.0-r3";
+filename = "baresip-mod-mwi-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-mwi-any" ];
+sha256 = "da47dbd83c075885c79e88536cb64dc792a68c8665a9e3c92043adb7a1b81f81";
+};
+baresip-mod-natpmp = {
+version = "3.16.0-r3";
+filename = "baresip-mod-natpmp-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-natpmp-any" ];
+sha256 = "409cddc1a126873546d0c12574b27f66493fd6089415a546413d60784cc517c4";
+};
+baresip-mod-netroam = {
+version = "3.16.0-r3";
+filename = "baresip-mod-netroam-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-netroam-any" ];
+sha256 = "d892bf84820c4638e54d2124c5e47a16467eee253d448bfb47f5febb88749b6a";
+};
+baresip-mod-opus = {
+version = "3.16.0-r3";
+filename = "baresip-mod-opus-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libopus" ];
+provides = [ "baresip-mod-opus-any" ];
+sha256 = "86a6132d9107125eb0a06bf7e2e9686de41a0ce6f127c1d32d5ee69a38d32665";
+};
+baresip-mod-opus_multistream = {
+version = "3.16.0-r3";
+filename = "baresip-mod-opus_multistream-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libopus" ];
+provides = [ "baresip-mod-opus_multistream-any" ];
+sha256 = "a4976d468cc4b00726ff7a63546196bc74ff13c79ffa9ef72b04745dc4aa7dc1";
+};
+baresip-mod-pcp = {
+version = "3.16.0-r3";
+filename = "baresip-mod-pcp-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-pcp-any" ];
+sha256 = "1def8f3812d5f524e99926a08e43f53e10b7c11b8e053083421fe1fe0334a8e2";
+};
+baresip-mod-plc = {
+version = "3.16.0-r3";
+filename = "baresip-mod-plc-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libspandsp" ];
+provides = [ "baresip-mod-plc-any" ];
+sha256 = "514e3c79be883316b17a2ece579c08265338df434c9b27d8450c3a00effc0237";
+};
+baresip-mod-portaudio = {
+version = "3.16.0-r3";
+filename = "baresip-mod-portaudio-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "portaudio" ];
+provides = [ "baresip-mod-portaudio-any" ];
+sha256 = "ae8bc72814bead2a25978fdcb957c17bc0a19345dc90774e1df2c5aefa415f65";
+};
+baresip-mod-presence = {
+version = "3.16.0-r3";
+filename = "baresip-mod-presence-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-presence-any" ];
+sha256 = "97a165278af19967b265080982072c499baec2982f56388861df12fcbb3816eb";
+};
+baresip-mod-pulse = {
+version = "3.16.0-r3";
+filename = "baresip-mod-pulse-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "pulseaudio" ];
+provides = [ "baresip-mod-pulse-any" ];
+sha256 = "713d208a1509dd2a804addba63b134f910f57d834bd1e6b52f3e0b29282e74ff";
+};
+baresip-mod-rtcpsummary = {
+version = "3.16.0-r3";
+filename = "baresip-mod-rtcpsummary-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-rtcpsummary-any" ];
+sha256 = "6985c9ad9da0e4f0ffab656d8e300e0e6198da1e0810560d003ec4dfcc815cc3";
+};
+baresip-mod-selfview = {
+version = "3.16.0-r3";
+filename = "baresip-mod-selfview-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-selfview-any" ];
+sha256 = "2d5ead184ebbcf208a7aaa757bd6b9d6556791fa5f0f58df922e90b2ef965b43";
+};
+baresip-mod-serreg = {
+version = "3.16.0-r3";
+filename = "baresip-mod-serreg-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-serreg-any" ];
+sha256 = "b4b354763f53998db943a3335572cfa53b0587799237614b5fcd1dcbfa384b6b";
+};
+baresip-mod-snapshot = {
+version = "3.16.0-r3";
+filename = "baresip-mod-snapshot-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libpng" ];
+provides = [ "baresip-mod-snapshot-any" ];
+sha256 = "32404a43f2070c32a17ffce7a35e408d11e585ccb3e0d1b63037edd31e89687a";
+};
+baresip-mod-sndfile = {
+version = "3.16.0-r3";
+filename = "baresip-mod-sndfile-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libsndfile" ];
+provides = [ "baresip-mod-sndfile-any" ];
+sha256 = "09669f9d0b839e5195214a1da45f805f34ce6b4f5dc052cda015455569695e46";
+};
+baresip-mod-srtp = {
+version = "3.16.0-r3";
+filename = "baresip-mod-srtp-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-srtp-any" ];
+sha256 = "382c7a068ed0358945df7b0b67ae6bde052636e7a5ee5b1d5359eedf591a8f7f";
+};
+baresip-mod-stdio = {
+version = "3.16.0-r3";
+filename = "baresip-mod-stdio-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-stdio-any" ];
+sha256 = "9c6a93d32bb3129b3742693e21cce0589f2e6195d68b9bdc44df00e29b8db6a2";
+};
+baresip-mod-swscale = {
+version = "3.16.0-r3";
+filename = "baresip-mod-swscale-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libffmpeg-full" ];
+provides = [ "baresip-mod-swscale-any" ];
+sha256 = "f093c26145d337af27819bf000b6e10a9d59a5a944dbb28ebda0228782a2a121";
+};
+baresip-mod-syslog = {
+version = "3.16.0-r3";
+filename = "baresip-mod-syslog-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-syslog-any" ];
+sha256 = "e8b71af2cbaaa668b31c372a4826a1aee5ec188fbfd41a16d8a0d41a4fc93620";
+};
+baresip-mod-uuid = {
+version = "3.16.0-r3";
+filename = "baresip-mod-uuid-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-uuid-any" ];
+sha256 = "94040c8a869dab7b058471ccd7dd01875e4b5d5517c729059af4c4ab9e4256d7";
+};
+baresip-mod-v4l2 = {
+version = "3.16.0-r3";
+filename = "baresip-mod-v4l2-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libv4l" ];
+provides = [ "baresip-mod-v4l2-any" ];
+sha256 = "aa3389b7ebcb3b87ac901c2a46652de5f13929e25782178ca0e9231b20a53b31";
+};
+baresip-mod-vidbridge = {
+version = "3.16.0-r3";
+filename = "baresip-mod-vidbridge-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-vidbridge-any" ];
+sha256 = "371b47e661aa29a3d9995289bd3dfea9784616aa180375b0a6380f6113228078";
+};
+baresip-mod-vidinfo = {
+version = "3.16.0-r3";
+filename = "baresip-mod-vidinfo-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-vidinfo-any" ];
+sha256 = "5811006d61a410bb32cad293d00ed1909db8ee823969c914b934d2aae4b17228";
+};
+baresip-mod-vp8 = {
+version = "3.16.0-r3";
+filename = "baresip-mod-vp8-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libvpx1.14" ];
+provides = [ "baresip-mod-vp8-any" ];
+sha256 = "31c3ccb95a18a176832b51710bceeeb1c52099267aacb142e4a6a1eba979041a";
+};
+baresip-mod-vp9 = {
+version = "3.16.0-r3";
+filename = "baresip-mod-vp9-3.16.0-r3.apk";
+depends = [ "baresip" "libc" "libvpx1.14" ];
+provides = [ "baresip-mod-vp9-any" ];
+sha256 = "042372bd2bc4b63952449d127e8cc29a1717a21b89131988d4cfa8fc93239405";
+};
+baresip-mod-vumeter = {
+version = "3.16.0-r3";
+filename = "baresip-mod-vumeter-3.16.0-r3.apk";
+depends = [ "baresip" "libc" ];
+provides = [ "baresip-mod-vumeter-any" ];
+sha256 = "f31103221fb4c8ced993b1e5a6e03a2d4e6d128d4664379391f32be572a5a43d";
 };
 bcg729 = {
 version = "1.1.1-r1";
@@ -3476,7 +3665,7 @@ version = "1.10.20140304-r6";
 filename = "gsm-utils-1.10.20140304-r6.apk";
 depends = [ "gsmlib" "libc" ];
 provides = [ "gsm-utils-any" ];
-sha256 = "0a0d05204d085a7d13b9ff85fe55058a4b16157be2712d080baa5eb52baeab87";
+sha256 = "30f69de853eb26d2adf018eb09882f663fe4165dacaa9e1da1bd2586728aa2fc";
 };
 gsmlib = {
 version = "1.10.20140304-r6";
@@ -5149,42 +5338,42 @@ version = "11.5.1.49-r1";
 filename = "rtpengine-11.5.1.49-r1.apk";
 depends = [ "bcg729" "glib2" "json-glib0" "libc" "libevent2-7" "libevent2-pthreads7" "libffmpeg-full" "libhiredis" "libip4tc2" "libip6tc2" "libmariadb3" "libmosquitto" "libopenssl3" "libopus" "libpcap1" "libpcre2" "libspandsp3-3" "libwebsockets-openssl" "xmlrpc-c" "xmlrpc-c-client" "zlib" ];
 provides = [ "rtpengine-any" ];
-sha256 = "c7c5ef1c5307924919bf118e2d631b5ff7c71f5d207dcaeefb4e0dd8288585ee";
+sha256 = "5460b360823ff6edd601445c2ea0ce89d4642d1a322f0f20670283e5f741b4d8";
 };
 rtpengine-no-transcode = {
 version = "11.5.1.49-r1";
 filename = "rtpengine-no-transcode-11.5.1.49-r1.apk";
 depends = [ "glib2" "json-glib0" "libc" "libevent2-7" "libevent2-pthreads7" "libhiredis" "libip4tc2" "libip6tc2" "libmosquitto" "libopenssl3" "libopus" "libpcap1" "libpcre2" "libwebsockets-openssl" "xmlrpc-c" "xmlrpc-c-client" "zlib" ];
 provides = [ "rtpengine-no-transcode-any" ];
-sha256 = "cb47aa7f9dd0c80b13db499e8a32b39e944a2916d905d7b0b4b3e1278e5345f0";
+sha256 = "057a02ea8058a632d24b1a139cb21ff633cc13fbc8b6ad81cfe729330eb2abec";
 };
 rtpengine-recording = {
 version = "11.5.1.49-r1";
 filename = "rtpengine-recording-11.5.1.49-r1.apk";
 depends = [ "bcg729" "glib2" "libc" "libcurl4" "libffmpeg-full" "libmariadb3" "libopenssl3" ];
 provides = [ "rtpengine-recording-any" ];
-sha256 = "033d52ee2699451b132f7063060d939e29f37bc75035ef7c5c30ea268e79146f";
+sha256 = "5380e33c9008444269f12b9c17c66d0057fe080e7c5230e547295ac1cb7a67e5";
 };
 rtpproxy = {
 version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libatomic1" "libc" "libpthread" "librt" "libsrtp2-1" ];
 provides = [ "rtpproxy-any" ];
-sha256 = "74b47d801645037e52ef0250c3f5fcceb7bdf7e99f602075df7e5183a720389f";
+sha256 = "1a6691452f962b1ec960836966a87b3f20b3548013a5d28e5c135f52af9cc0c4";
 };
 rtpproxy-mod-acct-csv = {
 version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-mod-acct-csv-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libc" "rtpproxy" ];
 provides = [ "rtpproxy-mod-acct-csv-any" ];
-sha256 = "e6ba688a78060fa22713c54c2bbc85ac166a64a124fb64bf5481c97fe5f7c1ec";
+sha256 = "549e53349f4f7ef5baddccc9f39c84426b0574c0a6943ab37e082bb498770bca";
 };
 rtpproxy-mod-acct-rtcp-hep = {
 version = "2025.11.04~4909e7b7-r1";
 filename = "rtpproxy-mod-acct-rtcp-hep-2025.11.04~4909e7b7-r1.apk";
 depends = [ "libc" "rtpproxy" ];
 provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-sha256 = "b955902d9e7cebfe44e33a8609bf6803d39ade46090e6bf090930544f7068bd2";
+sha256 = "9ee3e33d6cb73a5ce409f41fecb0112775d0f57b2726a66f5dadafcf64a4389c";
 };
 rtpproxy-util-extractaudio = {
 version = "2025.11.04~4909e7b7-r1";
@@ -5226,7 +5415,7 @@ version = "2025.07.24~0bb5dd4a-r1";
 filename = "siproxd-2025.07.24~0bb5dd4a-r1.apk";
 depends = [ "libc" "libltdl7" "libosip2-15" "libpthread" ];
 provides = [ "siproxd-any" ];
-sha256 = "9571e9f996a273e3290ced04f390aac35550b63bbb521b87da3af6c32d753c8c";
+sha256 = "90502430fa2586735ff372b14925217f73647ec347c9d3cb0f57eb3ef4142c69";
 };
 siproxd-mod-blacklist = {
 version = "2025.07.24~0bb5dd4a-r1";
