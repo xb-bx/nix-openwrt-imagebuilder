@@ -4,28 +4,28 @@ version = "13";
 filename = "464xlat-13.apk";
 depends = [ "ip" "kmod-nat46" "libc" ];
 provides = [ "464xlat-any" ];
-sha256 = "12f3089209a9929f4c84e896efc7f96b0a2ba01e240b1e65098dcbab958ba248";
+sha256 = "0184b6d8595a85d8f11700f86cb7bad4d862b9d59b69d7cf8787fe50791d669e";
 };
 "6in4" = {
 version = "29";
 filename = "6in4-29.apk";
 depends = [ "kmod-sit" "libc" "resolveip" "uclient-fetch" ];
 provides = [ "6in4-any" ];
-sha256 = "8b7a99e179969bca097770e6432d3531d797967f22dffdb705665468077d1637";
+sha256 = "223aedf9328f05fb22659e0053b3df675ff50e8b8596b64154f2c4de99a9bfdc";
 };
 "6rd" = {
 version = "13";
 filename = "6rd-13.apk";
 depends = [ "kmod-sit" "libc" ];
 provides = [ "6rd-any" ];
-sha256 = "977f6d5b6bd7e617b48521ae954924552e9da5920a497124a860f989958df716";
+sha256 = "ecbd86fa686c7a563e0ed55e35559b7975fcf3c5a94e60de90be96148dd1c7a2";
 };
 "6to4" = {
 version = "13";
 filename = "6to4-13.apk";
 depends = [ "kmod-sit" "libc" ];
 provides = [ "6to4-any" ];
-sha256 = "d1916512e3207cc46df0a76ffde380a59b088f729008e04400ea63c38beef031";
+sha256 = "2687254777b17a324cfee8cf2f6f9cd433dcc20b3a68488241e13411a4aee780";
 };
 adb = {
 version = "5.0.2~6fe92d1a-r5";
@@ -39,7 +39,7 @@ version = "2017.03.05-r1";
 filename = "adb-enablemodem-2017.03.05-r1.apk";
 depends = [ "adb" "libc" ];
 provides = [ "adb-enablemodem-any" ];
-sha256 = "4923a94118b37b77a38e46f01088cc41ee9cba3a555e585ccb206879bd7931e5";
+sha256 = "a110cf229998348bd5283aed80f48669a70d7ab0f72c8fea7e3b906733e4d260";
 };
 aeonsemi-as21xxx-firmware = {
 version = "20261019-r3";
@@ -200,21 +200,21 @@ version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca4019-ct-2023.04.04-r1.apk";
 depends = [ "libc" ];
 provides = [ "ath10k-firmware-qca4019" "ath10k-firmware-qca4019-ct-any" ];
-sha256 = "d5e4e723f7f0dbd7fc586fe8bae3a5a507110d833359ed43e2d007c25d8932ef";
+sha256 = "93ddcd820fe8e5f552f925b0c0ba42e3de2ff237fb9e26c4128f49c7ffe1b10e";
 };
 ath10k-firmware-qca4019-ct-full-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca4019-ct-full-htt-2023.04.04-r1.apk";
 depends = [ "libc" ];
 provides = [ "ath10k-firmware-qca4019" "ath10k-firmware-qca4019-ct" "ath10k-firmware-qca4019-ct-full-htt-any" ];
-sha256 = "98efab827c17e22d85a0e756cdebfc0ff6ad62946f716bfd4db986a8ca6a334b";
+sha256 = "3483b6d3653675a6b7bb4e03f8dd60f1a6fe5755df52de673cf821d50cb51efb";
 };
 ath10k-firmware-qca4019-ct-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca4019-ct-htt-2023.04.04-r1.apk";
 depends = [ "libc" ];
 provides = [ "ath10k-firmware-qca4019" "ath10k-firmware-qca4019-ct" "ath10k-firmware-qca4019-ct-htt-any" ];
-sha256 = "77199a1ec43f733b5d84e0364c183bd9767a0976dacf4219381096f774a34761";
+sha256 = "bcbcec4a24fe61e7ccae93b221bae56f8783ef7e2f427020988bd79e26fc640d";
 };
 ath10k-firmware-qca6174 = {
 version = "20261019-r3";
@@ -242,14 +242,14 @@ version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9887-ct-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9887" "libc" ];
 provides = [ "ath10k-firmware-qca9887" "ath10k-firmware-qca9887-ct-any" ];
-sha256 = "0326bdf09003d067e55d76c496491ef4cc14142ed307377e05728080d3c6f5ae";
+sha256 = "6013b8e4e6e4ba6d88feafd53b4a348c35d36231ba3b026afa284b41e5a2309f";
 };
 ath10k-firmware-qca9887-ct-full-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9887-ct-full-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9887" "libc" ];
 provides = [ "ath10k-firmware-qca9887" "ath10k-firmware-qca9887-ct" "ath10k-firmware-qca9887-ct-full-htt-any" ];
-sha256 = "409684f0cf0303448a6e9e54678c812bd0c8b8948401598ab6e8a06a85bad52d";
+sha256 = "802b3435bdf5742722c91f1e1cda2175fca16116e6bdf30f74f6d19d99c383e2";
 };
 ath10k-firmware-qca9888 = {
 version = "20261019-r3";
@@ -263,21 +263,21 @@ version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9888-ct-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9888" "libc" ];
 provides = [ "ath10k-firmware-qca9888" "ath10k-firmware-qca9888-ct-any" ];
-sha256 = "d9e5524ba9b09c3d8364bc4a348f4ea2331c8a99de5ffc3ce6335f425badb30f";
+sha256 = "2155b3d5ae5ed13dd9c0387735f40f2900c35139fb51c2855abd0d84046f8892";
 };
 ath10k-firmware-qca9888-ct-full-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9888-ct-full-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9888" "libc" ];
 provides = [ "ath10k-firmware-qca9888" "ath10k-firmware-qca9888-ct" "ath10k-firmware-qca9888-ct-full-htt-any" ];
-sha256 = "e04e0351956aaf381323cfdce7a70412f4a7ee5116eb7252fd49b6d1c40519fd";
+sha256 = "61b4dccec28726364a0652254156e679b1dbbd6ae9b1212ad1f61388341791a0";
 };
 ath10k-firmware-qca9888-ct-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9888-ct-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9888" "libc" ];
 provides = [ "ath10k-firmware-qca9888" "ath10k-firmware-qca9888-ct" "ath10k-firmware-qca9888-ct-htt-any" ];
-sha256 = "1451d646fac14cfec50994e92d4734479d878abfbcd0c9ab7ed21a5b8402c30d";
+sha256 = "72d147a8b9121d8d47c9cfd447d44ec0888b2fb6ea928daf5d45237706063e55";
 };
 ath10k-firmware-qca988x = {
 version = "20261019-r3";
@@ -291,14 +291,14 @@ version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca988x-ct-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca988x" "libc" ];
 provides = [ "ath10k-firmware-qca988x" "ath10k-firmware-qca988x-ct-any" ];
-sha256 = "71f7303d27bc258c621d8ec067758cb3931be6035791a2794edf9b553e418710";
+sha256 = "575c6250993813cb9975c79f0df4a3b4a93b823b19b0c4c26dc131478bec4003";
 };
 ath10k-firmware-qca988x-ct-full-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca988x-ct-full-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca988x" "libc" ];
 provides = [ "ath10k-firmware-qca988x" "ath10k-firmware-qca988x-ct" "ath10k-firmware-qca988x-ct-full-htt-any" ];
-sha256 = "edf266d1ceaa51bce1e3bacd133f4f61f7838260d24f76160c17dee984065a09";
+sha256 = "d7e33629abf1dca0e1a67aaeb9e6b4215a848225addaa7d4ef382bbef9d8393d";
 };
 ath10k-firmware-qca9984 = {
 version = "20261019-r3";
@@ -312,21 +312,21 @@ version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9984-ct-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9984" "libc" ];
 provides = [ "ath10k-firmware-qca9984" "ath10k-firmware-qca9984-ct-any" ];
-sha256 = "832aa67af56d90bf261398a4a90509827d6d61880cb63a711633e2c7e3bb7c92";
+sha256 = "526935bb02ec8523f6daa8d25e58e3f557b191bd99075c71cd3f55d5b49d8e1d";
 };
 ath10k-firmware-qca9984-ct-full-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9984-ct-full-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9984" "libc" ];
 provides = [ "ath10k-firmware-qca9984" "ath10k-firmware-qca9984-ct" "ath10k-firmware-qca9984-ct-full-htt-any" ];
-sha256 = "ae6b7c68f2e6f58eda463e7997c7da5ecf7f8adc0fa56f46070203d2532df789";
+sha256 = "3cd1cc9cb134eeffcf6523cc01a8bd30024a13e9f1172121e7b223b87445ec02";
 };
 ath10k-firmware-qca9984-ct-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca9984-ct-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca9984" "libc" ];
 provides = [ "ath10k-firmware-qca9984" "ath10k-firmware-qca9984-ct" "ath10k-firmware-qca9984-ct-htt-any" ];
-sha256 = "718ac0a41c73d4942e909d87f2cc05c2862d02ed6c0b7e2fab006a9da7023129";
+sha256 = "fc70f2c154c703625f2c73f375af9c7387ba3b05e9fc69c1ee4cb5b11bd9d2e4";
 };
 ath10k-firmware-qca99x0 = {
 version = "20261019-r3";
@@ -340,21 +340,21 @@ version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca99x0-ct-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca99x0" "libc" ];
 provides = [ "ath10k-firmware-qca99x0" "ath10k-firmware-qca99x0-ct-any" ];
-sha256 = "c6f3177d72fb90c0300660022a62a1baf3f603597757ea2d860042ccb7dcedb5";
+sha256 = "47efb6dac85c9b8ce6020de38d2f5a71cb77de43ff218ee363185b9ec83dfe8e";
 };
 ath10k-firmware-qca99x0-ct-full-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca99x0-ct-full-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca99x0" "libc" ];
 provides = [ "ath10k-firmware-qca99x0" "ath10k-firmware-qca99x0-ct" "ath10k-firmware-qca99x0-ct-full-htt-any" ];
-sha256 = "b51ec0a51b5a5f73915a42453756db8d872c3288414db8bd0154626b91cd42a2";
+sha256 = "ae30a1036d2aaf4fc4819ce07912297c4e603c49257a621b106285237d34129c";
 };
 ath10k-firmware-qca99x0-ct-htt = {
 version = "2023.04.04-r1";
 filename = "ath10k-firmware-qca99x0-ct-htt-2023.04.04-r1.apk";
 depends = [ "ath10k-board-qca99x0" "libc" ];
 provides = [ "ath10k-firmware-qca99x0" "ath10k-firmware-qca99x0-ct" "ath10k-firmware-qca99x0-ct-htt-any" ];
-sha256 = "7d179a00a0414fbed04d22eccd10a9df176865f86d7898e06ba1f2529f049da1";
+sha256 = "e60b9eb869aca0ab28d945ac7cef3ef4c8a180230143d30fe1871111487037b8";
 };
 ath11k-firmware-ipq5018 = {
 version = "2024.10.14~15f05012-r1";
@@ -473,7 +473,7 @@ version = "2.45.1-r1";
 filename = "binutils-2.45.1-r1.apk";
 depends = [ "ar" "libc" "objdump" ];
 provides = [ "binutils-any" ];
-sha256 = "9e9e8021a470b7eac2b3d65080e6aab0d768ddaf168e90387c3ed050ff382652";
+sha256 = "9119c4f1f446ce534b508f9adfc8e54928e3ff56ccc2f5284dff17bef4ab0e56";
 };
 blkdiscard = {
 version = "2.41.5-r1";
@@ -753,7 +753,7 @@ version = "1.37.0-r8";
 filename = "busybox-1.37.0-r8.apk";
 depends = [ "libc" ];
 provides = [ "busybox-any" ];
-sha256 = "9ef159a9163a580e2e9b0b62bfa9b0bf6a0b460bff742f6e32a26414f09b6d35";
+sha256 = "dd0baf017a2423fa4777d1672e3765b5c4020faa299bc4af8af8fb867aba084a";
 };
 busybox-selinux = {
 version = "1.37.0-r8";
@@ -837,7 +837,7 @@ version = "14";
 filename = "cli-14.apk";
 depends = [ "libc" "ucode" "ucode-mod-fs" "ucode-mod-rtnl" "ucode-mod-ubus" "ucode-mod-uline" "ucode-mod-uloop" ];
 provides = [ "cli-any" ];
-sha256 = "36c017b803b1d1e268a58a7a004a60507fe41e247c9fd36442c120087f32041f";
+sha256 = "3f966dce13442d7c427e73cd9916169fd480b688252a9ab472fea61fac1d3eec";
 };
 colrm = {
 version = "2.41.5-r1";
@@ -851,7 +851,7 @@ version = "2016.07.21";
 filename = "ct-bugcheck-2016.07.21.apk";
 depends = [ "libc" ];
 provides = [ "ct-bugcheck-any" ];
-sha256 = "21e98995c11f1cf3754263bbba647459ec1257236fcaf81fa56bb1e334675f59";
+sha256 = "998aa2fd0412cb33c62595b616cd3b8908fcb88ae29ac723b0d9c3aa37f3be32";
 };
 cypress-firmware-43012-sdio = {
 version = "5.10.9.2022.0909-r1";
@@ -991,7 +991,7 @@ version = "7";
 filename = "cypress-nvram-4339-sdio-7.apk";
 depends = [ "libc" ];
 provides = [ "cypress-nvram-4339-sdio-any" ];
-sha256 = "257e50fd55f27e9c51a7952afe6b5aaf1db5aa5cf3f17d1bb7ba2243ee80b327";
+sha256 = "26365d90fac399e4a3a6440d1e86d3bd2bc306843b3f6fc678cc4a5159058056";
 };
 dcb = {
 version = "6.18.0-r2";
@@ -1047,7 +1047,7 @@ version = "9";
 filename = "ds-lite-9.apk";
 depends = [ "kmod-ip6-tunnel" "libc" "resolveip" ];
 provides = [ "ds-lite-any" ];
-sha256 = "936a621002f66c300e8f8c99d59183740a79875184c3ab40d803edcc1e36d978";
+sha256 = "41497014bc764bb65fafa3a934008eee786771085be5142eae2a7bb67614116c";
 };
 dtc = {
 version = "1.7.2-r1";
@@ -1064,11 +1064,11 @@ provides = [ "dumpe2fs-any" ];
 sha256 = "6149ea3c5259834385c37186a87960cc1a07b18e24ba93dfdf6bda8b41369a3d";
 };
 dumpimage = {
-version = "2025.10-r2";
-filename = "dumpimage-2025.10-r2.apk";
+version = "2025.10-r3";
+filename = "dumpimage-2025.10-r3.apk";
 depends = [ "libc" ];
 provides = [ "dumpimage-any" ];
-sha256 = "8efd606cba28b3100058eabab22225b7f4476ade9aeba272ce23a682c828fcd0";
+sha256 = "615143db2de35f11c9a995255bd1e03a32b5b6450976e9be145542016793177e";
 };
 e100-firmware = {
 version = "20261019-r3";
@@ -1103,7 +1103,7 @@ version = "3";
 filename = "ead-3.apk";
 depends = [ "libc" ];
 provides = [ "ead-any" ];
-sha256 = "677b5f9155c447cf634f07b3b05499ab2412964b56310af5d9787abc7af737d0";
+sha256 = "15ed6a8739d83386afe513644fb44f365f5bc9611d33dac424f346c13360e221";
 };
 eapol-test = {
 version = "2025.08.26~ca266cc2-r11";
@@ -1260,11 +1260,11 @@ provides = [ "firewall4-any" "uci-firewall" ];
 sha256 = "0c363c2d053ad15dfcab24a72c51032483cf6846d15b0d7338c740f172640cf9";
 };
 fit-check-sign = {
-version = "2025.10-r2";
-filename = "fit-check-sign-2025.10-r2.apk";
+version = "2025.10-r3";
+filename = "fit-check-sign-2025.10-r3.apk";
 depends = [ "libc" ];
 provides = [ "fit-check-sign-any" ];
-sha256 = "f5df0baec3c047c27cde730a9404c1ba01f58e0d3c515033a932101c3a7570c3";
+sha256 = "e5e5b996b4d2ba77446dfac6c275b9a195c1523d8ae3473a3cdf9bc9f7df7b43";
 };
 flock = {
 version = "2.41.5-r1";
@@ -1278,21 +1278,21 @@ version = "4";
 filename = "fritz-caldata-4.apk";
 depends = [ "libc" "zlib" ];
 provides = [ "fritz-caldata-any" ];
-sha256 = "f1eb837b01480f871f393663986cd4ba444429a728d145c2fa55c3f5099c50f2";
+sha256 = "638375c53859a89a294170077b9780a7f46c99f140706a83d9a7bbee7b50491e";
 };
 fritz-tffs = {
 version = "4";
 filename = "fritz-tffs-4.apk";
 depends = [ "libc" ];
 provides = [ "fritz-tffs-any" ];
-sha256 = "6c40b5618a7e9b712c1ebb313f0b5c75c91c564951cfb0e815327c1198ab444d";
+sha256 = "18c719592bc57bddb37d9b98e46d762cbb5212d852a72c060f3d72d3aec42819";
 };
 fritz-tffs-nand = {
 version = "4";
 filename = "fritz-tffs-nand-4.apk";
 depends = [ "libc" ];
 provides = [ "fritz-tffs-nand-any" ];
-sha256 = "5b3d77ed41f87b84fc4534b1fa0ca7beba6161495fce17a5c3bacfec18a8ddde";
+sha256 = "50bdb572ec871dda5e2f176d2cb53dfa43e618ad79d4866ed6e2042ffea3cb10";
 };
 fstrim = {
 version = "2.41.5-r1";
@@ -1306,7 +1306,7 @@ version = "1.0.29-r1";
 filename = "fxload-1.0.29-r1.apk";
 depends = [ "libc" "libusb-1.0-0" ];
 provides = [ "fxload-any" ];
-sha256 = "154c9667f8a6539cb2777b1552c6de1e7f7e9541e23f52d1dcaa6b29ad598da0";
+sha256 = "6613770958768ee23217f021842925982b79a36044b4215fb2687176644ca17c";
 };
 gdb = {
 version = "16.3-r1";
@@ -1355,7 +1355,7 @@ version = "13";
 filename = "gre-13.apk";
 depends = [ "kmod-gre" "kmod-gre6" "libc" "resolveip" ];
 provides = [ "gre-any" "grev4" "grev6" ];
-sha256 = "8406135d34e1b9c040aba1ec5511b8f41c452030be774b69a11ccb55243aee65";
+sha256 = "ddc628a77877db2a813fe52756da9bdf9f38e732c94b00ebb90ae607759366c1";
 };
 hostapd = {
 version = "2025.08.26~ca266cc2-r11";
@@ -1530,7 +1530,7 @@ version = "4";
 filename = "ipip-4.apk";
 depends = [ "kmod-ipip" "libc" "resolveip" ];
 provides = [ "ipip-any" ];
-sha256 = "6f099aa12061b1901381eb5f68fd1f48438eed9b6c7ed8da25f805a3c5256aa9";
+sha256 = "b6c476ca3e8619a42daa201f2343886d5a16efacd939958847976c1906e9f67c";
 };
 ipset = {
 version = "7.24-r1";
@@ -1572,7 +1572,7 @@ version = "1";
 filename = "iwcap-1.apk";
 depends = [ "libc" ];
 provides = [ "iwcap-any" ];
-sha256 = "65dee02314a97d11c7a324e66ae876933d6495f68918341e5359ce1dc69d1fb8";
+sha256 = "d80b71b2c83cd911823d2109ca040dfd8e5cfc3c91c939385647050f29ff5287";
 };
 iwinfo = {
 version = "2026.12.16~fddb8642-r1";
@@ -1817,21 +1817,21 @@ version = "6.12.122-r1";
 filename = "ledhwbmon-6.12.122-r1.apk";
 depends = [ "libc" ];
 provides = [ "ledhwbmon-any" ];
-sha256 = "d5965155d4631e96ad8ee1e5d25cea022054b25ab5992e108f3edd49d09cb1cd";
+sha256 = "567e0a728a8af65e711f30aaad236459a555ec626cfbcb280c0a95dcdb8de09d";
 };
 ledumon = {
 version = "6.12.122-r1";
 filename = "ledumon-6.12.122-r1.apk";
 depends = [ "kmod-leds-uleds" "libc" ];
 provides = [ "ledumon-any" ];
-sha256 = "4ce37a4c5d8543b53e8f5cccb928b25ab62d12605f7d8ff295a0bb33751210d9";
+sha256 = "aedb9ae1ec957e2104a7edf5dbf9914d498c4bdf54be44eb9c1879d12416ae52";
 };
 libasm1 = {
 version = "0.192-r1";
 filename = "libasm1-0.192-r1.apk";
 depends = [ "libc" "libdw1" "libelf1" ];
 provides = [ "libasm" "libasm-any" ];
-sha256 = "3cead7c7327fe87f9dc055190b120bc1033e6476432a19c761b6f3fb965e5c4e";
+sha256 = "5e1eb825066b15d0ed47b339b70554cf9c0614182c33410e0262528f1de60bf8";
 };
 libaudit = {
 version = "3.1.5-r1";
@@ -1929,7 +1929,7 @@ version = "0.192-r1";
 filename = "libdw1-0.192-r1.apk";
 depends = [ "libbz2-1.0" "libc" "libelf1" "musl-fts" ];
 provides = [ "libdw" "libdw-any" ];
-sha256 = "d404f02313a70467299fd6ac1dc6dcd92b5d5224da19f4a29368a299e0ce77d0";
+sha256 = "acbab890fb0db1df14ae805947780a17f51d849daab6e655a1fa9ddabf2b7383";
 };
 libe2p2 = {
 version = "1.47.3-r1";
@@ -1943,7 +1943,7 @@ version = "0.192-r1";
 filename = "libelf1-0.192-r1.apk";
 depends = [ "libc" "zlib" ];
 provides = [ "libelf" "libelf-any" ];
-sha256 = "fe6c508d2fe026d8230fe6b95633d8cf9cd41ab26d872ff0bf1b5c2254409a1d";
+sha256 = "eac807471dbf70e5145d111075d9b2401ebf07a36799952fa023adea8a766e9c";
 };
 libertas-sdio-firmware = {
 version = "20261019-r3";
@@ -2160,7 +2160,7 @@ version = "6.4-r3";
 filename = "libncurses-dev-6.4-r3.apk";
 depends = [ "libc" "zlib" ];
 provides = [ "libncurses-dev-any" ];
-sha256 = "b2862c764c59327a514851a135e1e338669cf0381836fb3f6efa6fdf22fe76f3";
+sha256 = "a37df91c6d7a89f82ba9e05e60c516e0ae751bce0fce17d72d4bbd9a99e6a0b9";
 };
 libncurses6 = {
 version = "6.4-r3";
@@ -2307,7 +2307,7 @@ version = "3.5.10-r1";
 filename = "libopenssl3-3.5.10-r1.apk";
 depends = [ "libatomic1" "libc" ];
 provides = [ "libopenssl" "libopenssl-any" ];
-sha256 = "dae6b8f4992059917f02bef67dd29e00687708b32421e8cceb715e386d6229c1";
+sha256 = "97d806b6a43befbcf490079ab279a877199a0022f827815df315342364ad7e64";
 };
 libpcap1 = {
 version = "1.10.7-r1";
@@ -2727,14 +2727,14 @@ version = "5.9.4-r1";
 filename = "libwolfssl-benchmark-5.9.4-r1.apk";
 depends = [ "libc" "libwolfssl5.9.4.e624513f" ];
 provides = [ "libwolfssl-benchmark-any" ];
-sha256 = "f197187ba1e0a6eb81d991800d459b96a9af063fdba6ba7537b48627e011c89b";
+sha256 = "bc146bc1c6ef39fae05344ec0f63b67840dad5501d8a69e2b7854afdc054293a";
 };
 "libwolfssl5.9.4.e624513f" = {
 version = "5.9.4-r1";
 filename = "libwolfssl5.9.4.e624513f-5.9.4-r1.apk";
 depends = [ "libc" ];
 provides = [ "libcyassl" "libcyassl5.9.4.e624513f" "libwolfssl" "libwolfssl-any" ];
-sha256 = "d626d1e2fc4ca6ecd52e347bf356afdf3435183401b630a2c84a392a7fc2a3dd";
+sha256 = "901fc6889eb3c9a20b99c81873f2ac3957672f8e812c6f81ee9c25200f9100b4";
 };
 libxdp163 = {
 version = "1.6.3-r2";
@@ -2769,7 +2769,7 @@ version = "1.0.22-r1";
 filename = "lldpd-1.0.22-r1.apk";
 depends = [ "libc" "libcap" "libevent2-7" ];
 provides = [ "lldpd-any" ];
-sha256 = "65c04c1703f4556957354fb7f72df32151f9de571314f5ebfd90d647f26ee4d2";
+sha256 = "41e29c3b2498f61438f8c4763c353eb54112bf7648e9b5aa61080ba97a09079c";
 };
 logd = {
 version = "2025.10.30~6f78fa49-r1";
@@ -2874,7 +2874,7 @@ version = "7";
 filename = "map-7.apk";
 depends = [ "iptables-mod-conntrack-extra" "kmod-ip6-tunnel" "kmod-nat46" "libc" "libubox20260213" "libubus20251202" ];
 provides = [ "map-any" "map-t" ];
-sha256 = "914f28170b84940346fc9f13c6d1383b214b972a1b62a00be05e5706428cf660";
+sha256 = "c7a51707766561ff4c941b7df0f2867533fc158165f27f6902f6e165014a9707";
 };
 mbedtls-util = {
 version = "3.6.8-r1";
@@ -3091,14 +3091,14 @@ version = "1.1.6-r2";
 filename = "nftables-json-1.1.6-r2.apk";
 depends = [ "jansson4" "kmod-nft-core" "libc" "libnftnl11" ];
 provides = [ "nftables" "nftables-json-any" ];
-sha256 = "04b5cf53b71f78cfdb6b9e34d55326cd2caddf9ca21d127585af87851d701f21";
+sha256 = "a5ee406d0606f974c44360fe2f6b8e9be3c965fd66f5103ad0c1aac2eb002324";
 };
 nftables-nojson = {
 version = "1.1.6-r2";
 filename = "nftables-nojson-1.1.6-r2.apk";
 depends = [ "kmod-nft-core" "libc" "libnftnl11" ];
 provides = [ "nftables" "nftables-nojson-any" ];
-sha256 = "28118bb1e0dea709d6089e05fc7cb29181e34beb322632d5e0c13ec5eeede67b";
+sha256 = "f3c0c97eb30c75cdefc1274715cf0f77ab9d5b77857e82a1d3ddd010ae0a2a5e";
 };
 nilfs-checkpoint = {
 version = "2.2.17-r1";
@@ -3224,7 +3224,7 @@ version = "2024.08.05~3833ade1-r1";
 filename = "omnia-mcutool-2024.08.05~3833ade1-r1.apk";
 depends = [ "libc" "libopenssl3" "omnia-mcu-firmware" ];
 provides = [ "omnia-mcutool-any" ];
-sha256 = "3b226b1c8da431d05f8b7f55281bc4afffaf8615822a72f51d380e000bfcccde";
+sha256 = "1bb965da95e5b4451a1fa5a38b6593ab52159f4485fbd0f48b24484b32f6cccd";
 };
 openssl-util = {
 version = "3.5.10-r1";
@@ -3245,21 +3245,21 @@ version = "1";
 filename = "p54-pci-firmware-1.apk";
 depends = [ "libc" ];
 provides = [ "p54-pci-firmware-any" ];
-sha256 = "48e6de1e2a8dd8648d4c9614d59a66b2ecfb413ea8cd9c03a051705a557c9765";
+sha256 = "4457545ed7bfc5eb112818298d0f0607ab3ba44ab23ddd6f0b93f3d4a8dffbfd";
 };
 p54-spi-firmware = {
 version = "1";
 filename = "p54-spi-firmware-1.apk";
 depends = [ "libc" ];
 provides = [ "p54-spi-firmware-any" ];
-sha256 = "f1b3260789f1bdf9f721ef9b6258bd50dbfaf5d62db73a3fe26db729b7f02ab0";
+sha256 = "778d6f6982170b3683582eefc65b415c9fc7a2c1886d94488b5d11ff2b10f9f2";
 };
 p54-usb-firmware = {
 version = "1";
 filename = "p54-usb-firmware-1.apk";
 depends = [ "libc" ];
 provides = [ "p54-usb-firmware-any" ];
-sha256 = "9d7b730a0900cca7a28699b056248f60db9cb12824751bc4331d2b322c9aa4e8";
+sha256 = "1c97852255e4c4f2913e78bab92b0ba5edb7e784379f203c63158da2beb83186";
 };
 partx-utils = {
 version = "2.41.5-r1";
@@ -3273,7 +3273,7 @@ version = "1";
 filename = "pkgen-1.apk";
 depends = [ "libc" "ucode" "ucode-mod-fs" "ucode-mod-pkgen" ];
 provides = [ "pkgen-any" ];
-sha256 = "2e9bf44b72d9a4b6cef86d08b3d7d3104557ada050b5b7cd501f244af390b6d9";
+sha256 = "2324a9fb2eb2d77d658091a160e6ab0963abbbb71dbe46a83bb3593678032815";
 };
 policycoreutils = {
 version = "3.9-r1";
@@ -3490,35 +3490,35 @@ version = "1";
 filename = "provision-1.apk";
 depends = [ "libc" "ucode" "ucode-mod-fs" "ucode-mod-struct" ];
 provides = [ "provision-any" ];
-sha256 = "5dd638cf9bca72030735da2fc2d9ac016996f9cc87c7975595cdc85c8c68b536";
+sha256 = "144dc22bf53a5c0b39f05a63cb8aa7e11cf2904b8f7c90df3197f6a6522471cf";
 };
 px5g-mbedtls = {
 version = "13";
 filename = "px5g-mbedtls-13.apk";
 depends = [ "libc" "libmbedtls21" ];
 provides = [ "px5g" "px5g-mbedtls-any" ];
-sha256 = "cefce05571579174e84bec1b60b87cb695cd8a4a6f91f8800de8e2e71aac015d";
+sha256 = "b9ef5bb5702af853aa7ab16838e910937e95bd9f05315eb01e5bab5cb1839079";
 };
 px5g-standalone = {
 version = "13";
 filename = "px5g-standalone-13.apk";
 depends = [ "libc" ];
 provides = [ "px5g-standalone-any" ];
-sha256 = "f4390051035e7877d3e4d4b9ace33582584906df5b3dd158ce4b964a90da859e";
+sha256 = "56f7f6522c83417d9e528c238f7ac37773391a91e07ea2e597cc098c5572a440";
 };
 px5g-wolfssl = {
 version = "9";
 filename = "px5g-wolfssl-9.apk";
 depends = [ "libc" "libwolfssl5.9.4.e624513f" ];
 provides = [ "px5g" "px5g-wolfssl-any" ];
-sha256 = "e463191b5e946ed00de2dc764650a7d89daf5eb7ec7df7e7a5439e600f018009";
+sha256 = "e0eceb7c4f1dbafd918f93d5b2e2e46da0d3a60310eed456782692c012bf6c53";
 };
 qos-scripts = {
 version = "1.3.1-r33";
 filename = "qos-scripts-1.3.1-r33.apk";
 depends = [ "iptables" "iptables-mod-conntrack-extra" "iptables-mod-ipopt" "kmod-ifb" "kmod-sched-connmark" "kmod-sched-core" "libc" "tc" ];
 provides = [ "qos-scripts-any" ];
-sha256 = "b65337c8e53a3a1092bca14637f1530e35850746111f943d50b962fcc1c34364";
+sha256 = "f6f615872038704cacc330e940e7f63aaff1d5c66e1411533922883034f4d2d1";
 };
 r8152-firmware = {
 version = "20261019-r3";
@@ -3588,7 +3588,7 @@ version = "2";
 filename = "resolveip-2.apk";
 depends = [ "libc" ];
 provides = [ "resolveip-any" ];
-sha256 = "d764d35e7eb288eb68bf9039e2f2389b5669f8f33b048280002fa6f2c707ebb5";
+sha256 = "0d8faef311b66afb3748a0c71955c1600a859b96d669e602ed49e992b5092133";
 };
 rev = {
 version = "2.41.5-r1";
@@ -3651,7 +3651,7 @@ version = "4";
 filename = "rssileds-4.apk";
 depends = [ "libc" "libiwinfo20230701" "libnl-tiny1" "libubox20260213" "libuci20250120" ];
 provides = [ "rssileds-any" ];
-sha256 = "11882ee3e96a37bc4c5b94da0aaf57dbb49e4e5045a835b373173bc849a7ebe2";
+sha256 = "99d7b8524880505e3ff2e91c233c5294765ffb31474dd5ad39ad733a04636b07";
 };
 rt2800-pci-firmware = {
 version = "20261019-r3";
@@ -3917,7 +3917,7 @@ version = "6.12.122-r1";
 filename = "spidev-test-6.12.122-r1.apk";
 depends = [ "kmod-spi-dev" "libc" ];
 provides = [ "spidev-test-any" ];
-sha256 = "428a6940a38069f328cb59267cfb30594aaf7000df0530683661ee2cc5bcd5eb";
+sha256 = "e46c3af2d39a095efe746cc3de713dae1007961eec7e2f806a5a8873e3b3504a";
 };
 ss = {
 version = "6.18.0-r2";
@@ -3945,7 +3945,7 @@ version = "12";
 filename = "swconfig-12.apk";
 depends = [ "libc" "libnl-tiny1" "libuci20250120" ];
 provides = [ "swconfig-any" ];
-sha256 = "20bb7e9b8a03bfebd00151fb14f69ae38268d428df5c51d56c547f993867fe7b";
+sha256 = "fa48f409502be96300e5894d1556a790f7a6f04bd25d67663975152883488663";
 };
 sysfsutils = {
 version = "2.1.0-r4";
@@ -4407,7 +4407,7 @@ version = "6.12.122-r1";
 filename = "tmon-6.12.122-r1.apk";
 depends = [ "libc" "libncursesw6" ];
 provides = [ "tmon-any" ];
-sha256 = "4d78e17ee68cf1a05590957ac11e4d01e6ced47003fecf74cde0c8d6fdeb92a1";
+sha256 = "9e54d7379caf4b633884d9e93cd5b8b1e4c82013ef6691f40b105f693d6cb090";
 };
 trace-cmd = {
 version = "3.3.3-r1";
@@ -4484,7 +4484,7 @@ version = "1";
 filename = "ucode-mod-bpf-1.apk";
 depends = [ "libbpf1" "libc" "libucode20230711" ];
 provides = [ "ucode-mod-bpf-any" ];
-sha256 = "f3a9790c77c4ad010f40cdec14fd80f888380c340bbd1fbd39bd34ea539737a1";
+sha256 = "b86875f79ea1eb4de489359105f0414f3ff4942b862ed311bb7f6a035ad1d156";
 };
 ucode-mod-debug = {
 version = "2026.07.09~b885dd0f-r5";
@@ -4540,7 +4540,7 @@ version = "1";
 filename = "ucode-mod-pkgen-1.apk";
 depends = [ "libc" "libmbedtls21" "libucode20230711" ];
 provides = [ "ucode-mod-pkgen-any" ];
-sha256 = "8697f35a16dc00b73a5078329c9294971e2160ca973085edeeb0d5651d4545ed";
+sha256 = "02cc03c6a198df456d561a68a9fbce4021f7a173062a2176ad00324aae8916ba";
 };
 ucode-mod-resolv = {
 version = "2026.07.09~b885dd0f-r5";
@@ -4603,7 +4603,7 @@ version = "8";
 filename = "ucode-mod-uline-8.apk";
 depends = [ "libc" "libubox20260213" "libucode20230711" ];
 provides = [ "ucode-mod-uline-any" ];
-sha256 = "cdc8db058e4edd8c3a253b13bc1f42c2a0c367d0f9ddc60106caf431daf0b6e6";
+sha256 = "8ce9c295fe2fb1697e676234bfb6bfaf92548d262cf4aad592ecf0c4ccff5d74";
 };
 ucode-mod-uloop = {
 version = "2026.07.09~b885dd0f-r5";
@@ -4638,21 +4638,21 @@ version = "5";
 filename = "uencrypt-mbedtls-5.apk";
 depends = [ "libc" "libmbedtls21" ];
 provides = [ "uencrypt-mbedtls-any" ];
-sha256 = "72f259bae405358e4ffa2d678506293b4429fdc73e998550b60ee1731fd9f318";
+sha256 = "59954fa52b8f2dcafd01f0d98cab45ea678a22cfd2009a304750f0163150ac04";
 };
 uencrypt-openssl = {
 version = "5";
 filename = "uencrypt-openssl-5.apk";
 depends = [ "libc" "libopenssl3" ];
 provides = [ "uencrypt-openssl-any" ];
-sha256 = "555dd70f2d87cc0b621daeaf0d296013ee091fdab7db6cdca3ecf9561636492b";
+sha256 = "7fc3d71d4cc99580d54a72dc0a480345b12ce030451c178ec063a06eb51346ad";
 };
 uencrypt-wolfssl = {
 version = "5";
 filename = "uencrypt-wolfssl-5.apk";
 depends = [ "libc" "libwolfssl5.9.4.e624513f" ];
 provides = [ "uencrypt-wolfssl-any" ];
-sha256 = "8d36d0bc38792136efc8994e5e1fbf752fa2bfe111f56ed0ee5045f3477c6078";
+sha256 = "5739eb6fbc76643b306629a44f22fdd260ffc9a63b6e4509a86f59f8987c06f7";
 };
 ugps = {
 version = "2025.10.03~9a351d41-r1";
@@ -4722,7 +4722,7 @@ version = "14";
 filename = "unetmsg-14.apk";
 depends = [ "libc" "ucode" "ucode-mod-fs" "ucode-mod-socket" "ucode-mod-ubus" "ucode-mod-uloop" ];
 provides = [ "unetmsg-any" ];
-sha256 = "c82cb4f3cc8713c95b293486bd6669c99968b94d09a34b24a56364938533731b";
+sha256 = "a9d761df94f517d0c9e4a8ef7c4a9dd48043bf1895d26ad6e13e182dcb590f26";
 };
 unshare = {
 version = "2.41.5-r1";
@@ -4736,7 +4736,7 @@ version = "3";
 filename = "urandom-seed-3.apk";
 depends = [ "getrandom" "libc" ];
 provides = [ "urandom-seed-any" ];
-sha256 = "579e4a90d4cc99bf3119af61197acfed745536fa6ab0cb43602c06f80e44b59f";
+sha256 = "7ddeccc125f6cc8825ffd1112c92f6dca89e059219dabc4651f39594e55d4048";
 };
 urngd = {
 version = "2025.10.03~f17e33d9-r1";
@@ -4792,63 +4792,63 @@ version = "3.26.0-r1";
 filename = "valgrind-3.26.0-r1.apk";
 depends = [ "libc" "libpthread" "librt" ];
 provides = [ "valgrind-any" ];
-sha256 = "a0865acf5b6afee0b0f94d44bf6bbd5849d9b38c80440de3917578e965c8b274";
+sha256 = "c05d77ed26857ccad3cc6cba7228155725e0b16949c3c86477220c3a45f7ade7";
 };
 valgrind-cachegrind = {
 version = "3.26.0-r1";
 filename = "valgrind-cachegrind-3.26.0-r1.apk";
 depends = [ "libc" "valgrind" ];
 provides = [ "valgrind-cachegrind-any" ];
-sha256 = "71820111beadfc06e4600ad3db2365659d04e7fbb9b3c43cf62c9da30f3109b1";
+sha256 = "0e24a57aa38981fa46aa46a1e6350511b7c2d0d4d36394e4290f04a1b2ead73e";
 };
 valgrind-callgrind = {
 version = "3.26.0-r1";
 filename = "valgrind-callgrind-3.26.0-r1.apk";
 depends = [ "libc" "valgrind" ];
 provides = [ "valgrind-callgrind-any" ];
-sha256 = "a893e63a0b1d3017a3d231ab74a3540f2897becafeaa3746bd1d50dd13ca7f3e";
+sha256 = "4a12658bd56b956036d9999a4d289e3612fcb1428f9dca47a1b735ff66f333a0";
 };
 valgrind-drd = {
 version = "3.26.0-r1";
 filename = "valgrind-drd-3.26.0-r1.apk";
 depends = [ "libc" "valgrind" ];
 provides = [ "valgrind-drd-any" ];
-sha256 = "c6a7360f64023c4991917e3b8aa87f9b11fa7b2fe3aa4913d8c31e0ac0660e4a";
+sha256 = "576fc703ba78a64202af72d902599f056921b41503ffd4a36d9437fbd510b5ff";
 };
 valgrind-helgrind = {
 version = "3.26.0-r1";
 filename = "valgrind-helgrind-3.26.0-r1.apk";
 depends = [ "libc" "valgrind" ];
 provides = [ "valgrind-helgrind-any" ];
-sha256 = "fe3037d153158a4b1551084e68e86a2c5140883eea4598678429f75ffa36974d";
+sha256 = "7c5b9a844318cbf4e87f408b7a8aa870e065b468dd10ba9f6ced04e33c80c70f";
 };
 valgrind-massif = {
 version = "3.26.0-r1";
 filename = "valgrind-massif-3.26.0-r1.apk";
 depends = [ "libc" "valgrind" ];
 provides = [ "valgrind-massif-any" ];
-sha256 = "eb9c2f48b89b6e6261f6ce5ee5a1b2ef076237254929d35365d03b9c81d2c450";
+sha256 = "0df747f2ea0f91ef12d124460d973bed4a84ba86859ac0b4d38e825e3b1539d4";
 };
 valgrind-vgdb = {
 version = "3.26.0-r1";
 filename = "valgrind-vgdb-3.26.0-r1.apk";
 depends = [ "libc" "valgrind" ];
 provides = [ "valgrind-vgdb-any" ];
-sha256 = "45ce7f2f7c05aa2be6ab5aac3e00f65bb44e9494c493064fbacdd8e89e613f05";
+sha256 = "6abe52d2cc249f21a2a412ad269d1e8b3582b3e452923036a8f76466832d18fe";
 };
 vti = {
 version = "5";
 filename = "vti-5.apk";
 depends = [ "kmod-ip-vti" "kmod-ip6-vti" "libc" ];
 provides = [ "vti-any" "vtiv4" "vtiv6" ];
-sha256 = "b1733982efed7e4aedc8636c65ef15a3223158e9a7fcac8ae08ac4f8dbc4159c";
+sha256 = "f16d10308cc0df7498bd0b2c97ece9d7493fe8d033d12d1cad89486f349edcbd";
 };
 vxlan = {
 version = "7";
 filename = "vxlan-7.apk";
 depends = [ "kmod-vxlan" "libc" ];
 provides = [ "vxlan-any" ];
-sha256 = "37d2ce59388a595b9f139ee4197f14e24360380ba6db0e2fd7edff9d1b149c74";
+sha256 = "16b15d2b01daaa35deca78f348de6eace34d24c0be1fee3f31e4fae987910ac4";
 };
 wall = {
 version = "2.41.5-r1";
@@ -4876,7 +4876,7 @@ version = "1.0-r2";
 filename = "wifi-scripts-1.0-r2.apk";
 depends = [ "libc" "netifd" "ucode" "ucode-mod-digest" "ucode-mod-nl80211" "ucode-mod-rtnl" "ucode-mod-ubus" "ucode-mod-uci" ];
 provides = [ "wifi-scripts-any" ];
-sha256 = "20c1e09bc23b1986cb3ec440cc741076b0fd27e566f40308876b18fdbe26fac9";
+sha256 = "f6a5fcddc427d0a2adb14706b569f8b922710e92a605c2eb3523f7d1dbcc509b";
 };
 wil6210-firmware = {
 version = "20261019-r3";
@@ -5100,7 +5100,7 @@ version = "2019.04.29-r6";
 filename = "wwan-2019.04.29-r6.apk";
 depends = [ "libc" ];
 provides = [ "wwan-any" ];
-sha256 = "2335622b5f392044cb03638253c645d4de5e6e14d0f15602f21557129c7471ba";
+sha256 = "5432cb11f2cef73ac06e857289fd8e71ae67ef6902a29177e61a2a149d14cd95";
 };
 xdp-filter = {
 version = "1.6.3-r2";
@@ -5128,7 +5128,7 @@ version = "5";
 filename = "xfrm-5.apk";
 depends = [ "kmod-xfrm-interface" "libc" ];
 provides = [ "xfrm-any" ];
-sha256 = "0c016c5913360f735e3d9172c5d6ef1999087e25048ca660181fc714a2361979";
+sha256 = "cccae5b8b2707577ef7e938bb282890cea1af543e10183178c59a12a4dd085d3";
 };
 zlib = {
 version = "1.3.2-r2";
@@ -5142,20 +5142,20 @@ version = "1.3.2-r2";
 filename = "zlib-dev-1.3.2-r2.apk";
 depends = [ "libc" "zlib" ];
 provides = [ "zlib-dev-any" ];
-sha256 = "e868d49e363ec258685ace92f84c9110a2de5e7025eb9bed4a250363b91bc6ea";
+sha256 = "a02021f2540de2b1de59b726a49f7ee09178cb327e12e592a90138d9e70547bc";
 };
 zram-swap = {
 version = "32";
 filename = "zram-swap-32.apk";
 depends = [ "kmod-zram" "libc" ];
 provides = [ "zram-swap-any" ];
-sha256 = "04e2c1a58672909ae4c09184bf4aaf3bb3faed7b916ee5ea8def462a4dfa4512";
+sha256 = "351625fc85687ca65c9e6cad5c7cf488b1bc81f7e626a445295f953053cbfd07";
 };
 zyxel-bootconfig = {
 version = "1";
 filename = "zyxel-bootconfig-1.apk";
 depends = [ "libc" ];
 provides = [ "zyxel-bootconfig-any" ];
-sha256 = "00bc8a5bb4c846d0e99ea0725f3c6dc26ae5d05c9c9bd8cfc272847df21ed971";
+sha256 = "c271b3bf79034f43fad2c666d3af10276d10994acb6c646812429b3dd64dd05e";
 };
 }
