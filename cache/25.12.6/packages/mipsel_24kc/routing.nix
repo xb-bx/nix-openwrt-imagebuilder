@@ -49,11 +49,11 @@ provides = [ "batctl" "batctl-tiny-any" ];
 sha256 = "2b48aed952b394c5182080b36e7cad84669c2adc43113ed181c170572bfee3d3";
 };
 batmand = {
-version = "2022.12.31~2f62b17d-r2";
-filename = "batmand-2022.12.31~2f62b17d-r2.apk";
+version = "2022.12.31~2f62b17d-r3";
+filename = "batmand-2022.12.31~2f62b17d-r3.apk";
 depends = [ "kmod-tun" "libc" "libpthread" ];
 provides = [ "batmand-any" ];
-sha256 = "220a5029a331e92004ce2a268e5da19bb87b15f8aa3556eb692c3bedc67f529b";
+sha256 = "30c7f62f3edd01a8d603bc9e99dba28ff68fab33330e941bdda8260862dc835c";
 };
 bird2 = {
 version = "2.19.3-r1";
@@ -77,25 +77,25 @@ provides = [ "bird2cl-any" ];
 sha256 = "8766cf7eb64b20d5cacb2c6bb184255fb8d78dd43efa468c29b13447585b6c87";
 };
 bird3 = {
-version = "3.3.3-r1";
-filename = "bird3-3.3.3-r1.apk";
+version = "3.4.1-r1";
+filename = "bird3-3.4.1-r1.apk";
 depends = [ "libatomic1" "libc" "libpthread" ];
 provides = [ "bird3-any" ];
-sha256 = "017d83cb1341f816fc344cf5f005481449c09742ff4779254cd134c073d037ca";
+sha256 = "bca839cdd570c4b07d646d36c47b86b52aed5e4c518a47f9b2382ee0928a00f6";
 };
 bird3c = {
-version = "3.3.3-r1";
-filename = "bird3c-3.3.3-r1.apk";
+version = "3.4.1-r1";
+filename = "bird3c-3.4.1-r1.apk";
 depends = [ "bird3" "libc" "libncurses6" "libreadline8" ];
 provides = [ "bird3c-any" ];
-sha256 = "9a2df53db5c043a6a7baee6559fb248112ccc729892e9d80f74b8f3ab874adbf";
+sha256 = "47c3491a6785d9871d24ab87c04685115a3f2fcda7b08c4858868fa5e71e3639";
 };
 bird3cl = {
-version = "3.3.3-r1";
-filename = "bird3cl-3.3.3-r1.apk";
+version = "3.4.1-r1";
+filename = "bird3cl-3.4.1-r1.apk";
 depends = [ "bird3" "libc" ];
 provides = [ "bird3cl-any" ];
-sha256 = "9dd2035f2e19be82deed3d18bf401c3d287bcc5ebe63bb03e474df293fe17c4e";
+sha256 = "25896cd7cec73455af4a74ceb64d739e7a43b41ba3604ddb6f355ea23728378f";
 };
 bmx7 = {
 version = "2024.06.11-r2";
@@ -165,7 +165,7 @@ version = "21.1-r7";
 filename = "cjdns-tests-21.1-r7.apk";
 depends = [ "libc" "libpthread" "librt" ];
 provides = [ "cjdns-tests-any" ];
-sha256 = "da7941696209ac85713fbeddb0a00c3b3a8e4bbe32e193ed84dd18b7f56535ae";
+sha256 = "dc9320f63071851b89b402887cd327c5bab4a80a56956a5d689c821873e8621e";
 };
 luci-app-cjdns = {
 version = "1.3-r9";
@@ -214,7 +214,7 @@ version = "2024.06.09~d72be9ad-r4";
 filename = "olsrd-2024.06.09~d72be9ad-r4.apk";
 depends = [ "ip6tables" "iptables" "libc" "libpthread" "libubus20251202" ];
 provides = [ "olsrd-any" ];
-sha256 = "490fd0c031984e433ec94bcfbbbc8c2f418e8fd0bb05ae994f2282dad0530849";
+sha256 = "165fcfcf5f0231e69d9a811cb57cfa0846620c29e7e5e4561de2d0411c76beb0";
 };
 olsrd-mod-arprefresh = {
 version = "2024.06.09~d72be9ad-r4";
@@ -378,11 +378,11 @@ provides = [ "prince-any" ];
 sha256 = "951e49cbb0dbf8a513c54495edcce48073a92fd11d91f4b3ec347189913eeead";
 };
 vis = {
-version = "2013.04.07~7710cce4-r10";
-filename = "vis-2013.04.07~7710cce4-r10.apk";
+version = "2013.04.07~7710cce4-r11";
+filename = "vis-2013.04.07~7710cce4-r11.apk";
 depends = [ "libc" "libpthread" ];
 provides = [ "vis-any" ];
-sha256 = "1ccd8d8b8a77d2f7c2f5c6d45a950b9aaabaffe0922972e090980ee4570d8840";
+sha256 = "64a440f5c23ce108023fa3fbb179459f37f922ac21aec5b5216eff58c0c3a7ae";
 };
 zonestitcher = {
 version = "2020.05.22~0dfef1eb-r3";
