@@ -49,11 +49,11 @@ provides = [ "batctl" "batctl-tiny-any" ];
 sha256 = "2b48aed952b394c5182080b36e7cad84669c2adc43113ed181c170572bfee3d3";
 };
 batmand = {
-version = "2022.12.31~2f62b17d-r3";
-filename = "batmand-2022.12.31~2f62b17d-r3.apk";
+version = "2022.12.31~2f62b17d-r4";
+filename = "batmand-2022.12.31~2f62b17d-r4.apk";
 depends = [ "kmod-tun" "libc" "libpthread" ];
 provides = [ "batmand-any" ];
-sha256 = "30c7f62f3edd01a8d603bc9e99dba28ff68fab33330e941bdda8260862dc835c";
+sha256 = "d18129306ee28cb50c88c58f955121153480200186be73e15fb1de65a575cc41";
 };
 bird2 = {
 version = "2.19.3-r1";
@@ -165,7 +165,7 @@ version = "21.1-r7";
 filename = "cjdns-tests-21.1-r7.apk";
 depends = [ "libc" "libpthread" "librt" ];
 provides = [ "cjdns-tests-any" ];
-sha256 = "dc9320f63071851b89b402887cd327c5bab4a80a56956a5d689c821873e8621e";
+sha256 = "5dfa49ec23fe9f3c9b8516ba81502fbbd1a900d934ba8a286f18ff5adfe1ec47";
 };
 luci-app-cjdns = {
 version = "1.3-r9";
@@ -214,7 +214,7 @@ version = "2024.06.09~d72be9ad-r4";
 filename = "olsrd-2024.06.09~d72be9ad-r4.apk";
 depends = [ "ip6tables" "iptables" "libc" "libpthread" "libubus20251202" ];
 provides = [ "olsrd-any" ];
-sha256 = "165fcfcf5f0231e69d9a811cb57cfa0846620c29e7e5e4561de2d0411c76beb0";
+sha256 = "490fd0c031984e433ec94bcfbbbc8c2f418e8fd0bb05ae994f2282dad0530849";
 };
 olsrd-mod-arprefresh = {
 version = "2024.06.09~d72be9ad-r4";
