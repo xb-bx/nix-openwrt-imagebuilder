@@ -473,7 +473,7 @@ version = "2.45.1-r1";
 filename = "binutils-2.45.1-r1.apk";
 depends = [ "ar" "libc" "objdump" ];
 provides = [ "binutils-any" ];
-sha256 = "9119c4f1f446ce534b508f9adfc8e54928e3ff56ccc2f5284dff17bef4ab0e56";
+sha256 = "9e9e8021a470b7eac2b3d65080e6aab0d768ddaf168e90387c3ed050ff382652";
 };
 blkdiscard = {
 version = "2.41.5-r1";

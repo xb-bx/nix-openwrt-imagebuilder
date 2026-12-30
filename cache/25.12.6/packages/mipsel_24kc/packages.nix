@@ -74,7 +74,7 @@ version = "4.5.11-r2";
 filename = "adblock-4.5.11-r2.apk";
 depends = [ "ca-bundle" "coreutils" "coreutils-sort" "firewall4" "gawk" "jshn" "jsonfilter" "libc" "rpcd" "rpcd-mod-rpcsys" ];
 provides = [ "adblock-any" ];
-sha256 = "96f5329f5d7de50f574acf88ffed14c5d587aed19c003301b0da6d58e7d41295";
+sha256 = "d4f24ff5d6a5feda08db65beaddfce88a3915748cee234859a95dd8be4c863bd";
 };
 adblock-fast = {
 version = "1.2.4-r4";
@@ -165,7 +165,7 @@ version = "2.25-r5";
 filename = "alpine-2.25-r5.apk";
 depends = [ "libc" "libncurses6" "libopenssl3" "libpam" "libpthread" ];
 provides = [ "alpine-any" ];
-sha256 = "159a76e3ddd8c4ffb2d4c2ce077efd6813a3b8a72a3c5f7185cd53bc97080099";
+sha256 = "758712964d3af5ca759262b056babe665106115b2cdb7bddbebae1857720d1c0";
 };
 alsa-lib = {
 version = "1.2.11-r1";
@@ -543,7 +543,7 @@ version = "1.0-r1";
 filename = "autopart-1.0-r1.apk";
 depends = [ "libc" "lvm2" "partx-utils" "sfdisk" ];
 provides = [ "autopart-any" ];
-sha256 = "5a0d2b0423811e8f1fbefa9c939ba37536b23070e65f5193015e53beb1842b1c";
+sha256 = "967bee7e5ce6c29cd2cd77798b510111745c8d3753db8fe697e8329025570a76";
 };
 autossh = {
 version = "1.4g-r5";
@@ -620,7 +620,7 @@ version = "1.9.2-r6";
 filename = "banip-1.9.2-r6.apk";
 depends = [ "ca-bundle" "firewall4" "gawk" "jshn" "jsonfilter" "libc" "rpcd" "rpcd-mod-rpcsys" ];
 provides = [ "banip-any" ];
-sha256 = "b7ee7e25e4db33969c48737153d4e93aa398a6e11ac942bfb2fc2b7e2d20c10e";
+sha256 = "1f94f89d7e972e786d0534e2ba501a059733a0a5e75cce21a0990103011478a2";
 };
 base16384 = {
 version = "2.3.2-r1";
@@ -655,7 +655,7 @@ version = "5-r12";
 filename = "bcp38-5-r12.apk";
 depends = [ "libc" ];
 provides = [ "bcp38-any" ];
-sha256 = "58cda99eb9001589806e6635e1d3ea35508ce680d223dbce5491615840848509";
+sha256 = "9bc64f827b133b2d9cc932a99a55343e962fe1326a5b6c18cd500155a4105de7";
 };
 beanstalkd = {
 version = "1.13-r1";
@@ -693,11 +693,11 @@ provides = [ "bigclown-firmware-tool-any" ];
 sha256 = "b705726edec80455a23110fbbcf0237eba4695fc02d6e8c3a59c3b7871c3fd71";
 };
 bigclown-gateway = {
-version = "1.17.0-r1";
-filename = "bigclown-gateway-1.17.0-r1.apk";
-depends = [ "kmod-usb-acm" "kmod-usb-serial-ftdi" "libc" "python3-appdirs" "python3-click" "python3-click-log" "python3-paho-mqtt" "python3-pyserial" "python3-schema" "python3-yaml" ];
+version = "1.17.0-r5";
+filename = "bigclown-gateway-1.17.0-r5.apk";
+depends = [ "kmod-usb-acm" "kmod-usb-serial-ftdi" "libc" "python3-appdirs" "python3-click" "python3-click-log" "python3-codecs" "python3-decimal" "python3-openssl" "python3-paho-mqtt" "python3-pyserial" "python3-schema" "python3-yaml" ];
 provides = [ "bigclown-gateway-any" ];
-sha256 = "4e291a66bdf782e9c68d0505933a4b220b6684f287a44f8f69bf46b3b0c51487";
+sha256 = "d236019d23fa512f595db629c05883a84977bc5b09ab2df83a792792a2476f30";
 };
 bigclown-mqtt2influxdb = {
 version = "1.4.0-r1";
@@ -1705,14 +1705,14 @@ version = "7.6.0-r1";
 filename = "cligen-7.6.0-r1.apk";
 depends = [ "libc" "libxml2-16" ];
 provides = [ "cligen-any" ];
-sha256 = "121493e415812d0889fea76a64b3c1f018b5baa0ef18fbe54d88a695cdc58dc6";
+sha256 = "cbc55921ea4f7d01d76d77c478c5527b9180bd848bfe40e7136d30fda664ce7d";
 };
 clixon = {
 version = "7.6.0-r1";
 filename = "clixon-7.6.0-r1.apk";
 depends = [ "cligen" "libc" "libcurl4" "libnghttp2-14" "libopenssl3" ];
 provides = [ "clixon-any" ];
-sha256 = "50cbc9d22569499b61abe89bb976e11df6680519343473a7bf8fef7adc37a051";
+sha256 = "6ef9050e4e914a60f52a7643b089190a4ef35e6c971e3adf6cdc05d95ead3035";
 };
 clocate = {
 version = "2023.01.20~510cc944-r1";
@@ -3161,14 +3161,14 @@ version = "1.6.2-r2";
 filename = "crowdsec-1.6.2-r2.apk";
 depends = [ "libc" ];
 provides = [ "crowdsec-any" ];
-sha256 = "afa253f1756e27de0ebcab03b6ef278e95a5d4b7f08e29fe278bb3f22727a53c";
+sha256 = "2aacc5077df090e23196910d7fa0eb909fb8b9e1baecfcab93bbac49276710a6";
 };
 crowdsec-firewall-bouncer = {
 version = "0.0.34-r2";
 filename = "crowdsec-firewall-bouncer-0.0.34-r2.apk";
 depends = [ "libc" ];
 provides = [ "crowdsec-firewall-bouncer-any" ];
-sha256 = "bccafdaacb6c627ec7fd921e59f923b24a46bbe6081f310fb7ad8af7d531e3f0";
+sha256 = "93e18a697b1ea0642d79c38aeeb90b862a0488b2e2e45feab0fb71a371abcabf";
 };
 crun = {
 version = "1.17-r3";
@@ -3518,7 +3518,7 @@ version = "2025.1-r1";
 filename = "debian-archive-keyring-2025.1-r1.apk";
 depends = [ "libc" ];
 provides = [ "debian-archive-keyring-any" ];
-sha256 = "9fd2a72d2c4faae63d2c7df46f7f426a626ced1c0b61d63628d22e3cabf2b842";
+sha256 = "e56ee08a6f531b316be4868cb78cfe014b347ce2f768f3dd849aaa5e4ec28d32";
 };
 debootstrap = {
 version = "1.0.143-r1";
@@ -4330,7 +4330,7 @@ version = "1.1.0-r2";
 filename = "fail2ban-1.1.0-r2.apk";
 depends = [ "libc" "nftables" "python3-ctypes" "python3-email" "python3-light" "python3-logging" "python3-pkg-resources" "python3-sqlite3" "python3-urllib" ];
 provides = [ "fail2ban-any" ];
-sha256 = "a1647933314ce8d52b2530b000be5eac91749502e85b05a2614b1aa9e2477361";
+sha256 = "409047de9292858d38f4b33f28750753dc8342e68f63004c11218c8e8510a6e0";
 };
 fail2ban-src = {
 version = "1.1.0-r2";
@@ -4344,7 +4344,7 @@ version = "2.6-r2";
 filename = "fakeidentd-2.6-r2.apk";
 depends = [ "libc" ];
 provides = [ "fakeidentd-any" ];
-sha256 = "f53a7a0920296f20dbbbe45dd4dfb0d97a54e6a275a18bfac290d8507e59eda6";
+sha256 = "6e33983b602be9cf5950ee054074e22cdc1f260e0acdb5d296777d4108f852e7";
 };
 fakepop = {
 version = "11-r2";
@@ -4575,7 +4575,7 @@ version = "3.2.10-r2";
 filename = "freeradius3-democerts-3.2.10-r2.apk";
 depends = [ "freeradius3" "libc" ];
 provides = [ "freeradius3-democerts-any" ];
-sha256 = "5e12e2102281871a59fd6c03eba6e129764c847aca4eb8ad766cd1c4cb6b1edb";
+sha256 = "72e013a9ad2e44b9b5ef1e1fb4c5000e444311e017de2ae0ac3beacd7cdf145c";
 };
 freeradius3-mod-always = {
 version = "3.2.10-r2";
@@ -5310,7 +5310,7 @@ version = "14.3.0-r7";
 filename = "gcc-14.3.0-r7.apk";
 depends = [ "binutils" "libc" "libstdcpp6" "libzstd" ];
 provides = [ "gcc-any" ];
-sha256 = "c370cfd8a3c423d87aae32a751f24bcf604b3b2b83416d6800517afac777c092";
+sha256 = "1f46e638229939edb048092721ebadbcb946c3c9c6263d766672e56d6165e151";
 };
 gddrescue = {
 version = "1.27-r1";
@@ -5422,7 +5422,7 @@ version = "1.00-r2";
 filename = "gkermit-1.00-r2.apk";
 depends = [ "libc" ];
 provides = [ "gkermit-any" ];
-sha256 = "0a39375940b2cef5286aa380ee3d44865003b6f81d2e66dc88746edaa3b02a59";
+sha256 = "a0bdd00ca42cd9585ede9d8b6c38c8b5b0f6220d7094eca4918ca36b3879ab59";
 };
 gkrellmd = {
 version = "2.4.0-r1";
@@ -10560,7 +10560,7 @@ version = "1.3.6-r2";
 filename = "libopen62541-1.3.6-r2.apk";
 depends = [ "libatomic1" "libc" "libpthread" "librt" "libstdcpp6" "zlib" ];
 provides = [ "libopen62541-any" ];
-sha256 = "0c2f02e04300e9b6097deb499c76eb441316a203e0355a2760be37d4b013360f";
+sha256 = "2585f1696102e13f0763836c4b24cd2cdbbb5dca51a1e70beb26d5510c21c1b2";
 };
 libopendkim = {
 version = "2.10.3-r7";
@@ -11078,7 +11078,7 @@ version = "1.0.0-r9";
 filename = "librespeed-common-1.0.0-r9.apk";
 depends = [ "jshn" "jsonfilter" "libc" "librespeed-cli" "rpcd-mod-ucode" "ucode" "ucode-mod-fs" "ucode-mod-uci" ];
 provides = [ "librespeed-common-any" ];
-sha256 = "8b0005e0b8f77349f0dde7fa511d4a8e7a3839e31dbbdc9be354505bfee5076e";
+sha256 = "16c93190972fabd984d7e07a9c2e6bd4bf582b40f3abe5609f2cfeea4e1a3b84";
 };
 librespeed-go = {
 version = "1.1.5-r6";
@@ -17301,112 +17301,112 @@ version = "1.30.7-r1";
 filename = "nginx-full-1.30.7-r1.apk";
 depends = [ "libc" "libopenssl3" "libpcre2" "libpthread" "libxml2-16" "nginx-ssl-util" "zlib" ];
 provides = [ "nginx" "nginx-full-any" ];
-sha256 = "231a7582a20f865ab7b6c22a8257790ccfb7f1b9724988db4602ac5960f1ec3b";
+sha256 = "cc6847a62c91193007ac37f881ad18f1efad768451b32c373771a8b162493907";
 };
 nginx-mod-brotli = {
 version = "1.30.7-r1";
 filename = "nginx-mod-brotli-1.30.7-r1.apk";
 depends = [ "libc" "nginx" ];
 provides = [ "nginx-mod-brotli-any" ];
-sha256 = "7136235f17d2bcb1242cd577bb48b7714e133ae2f66848dc7dfc7c339fd95b0e";
+sha256 = "846150ec3237c9372e5c32f726795e259cc8d2bbfc83aa233cd9906a74b30c14";
 };
 nginx-mod-dav-ext = {
 version = "1.30.7-r1";
 filename = "nginx-mod-dav-ext-1.30.7-r1.apk";
 depends = [ "libc" "libxml2-16" "nginx" ];
 provides = [ "nginx-mod-dav-ext-any" ];
-sha256 = "fca9434de058b8462c02d2b0d0b6274f5049e87c40bcfb1084d7e44bca2878d0";
+sha256 = "2fe58ae0da4ce5809690549c18cf216f3a309676d0d5d0f1f35e9529ea8d6af3";
 };
 nginx-mod-geoip2 = {
 version = "1.30.7-r1";
 filename = "nginx-mod-geoip2-1.30.7-r1.apk";
 depends = [ "libc" "libmaxminddb" "nginx" "nginx-mod-stream" ];
 provides = [ "nginx-mod-geoip2-any" ];
-sha256 = "fe6d3c47fb2cb854e2f0cd1ba484575dbadda11e062b1414b376572e6c683be0";
+sha256 = "a06cad7e1f8d51f6b40fce0c7979af5d5902cbf2f7777c4182bac05cc6d8e514";
 };
 nginx-mod-headers-more = {
 version = "1.30.7-r1";
 filename = "nginx-mod-headers-more-1.30.7-r1.apk";
 depends = [ "libc" "nginx" ];
 provides = [ "nginx-mod-headers-more-any" ];
-sha256 = "e0a0c31d67b5c1b133c91599da48ae2d04564d751eeb9e54ce4980de9f2ff3cc";
+sha256 = "9eb46761361f5f96b11c7621a967ae29aa3f603f3848990989098f742060b0bb";
 };
 nginx-mod-lua = {
 version = "1.30.7-r1";
 filename = "nginx-mod-lua-1.30.7-r1.apk";
 depends = [ "libc" "nginx" "nginx-mod-lua-resty-core" ];
 provides = [ "nginx-mod-lua-any" ];
-sha256 = "a9848f532eb34ecd86e9a9c0bd6608347c2da9785b6653ed0ebe3a8fa9e81ca5";
+sha256 = "36ee499734709c97b85988a3f36a443e5bd340b51c51578ffc4b9fbd9953bcc4";
 };
 nginx-mod-lua-resty-core = {
 version = "1.30.7-r1";
 filename = "nginx-mod-lua-resty-core-1.30.7-r1.apk";
 depends = [ "libc" "nginx-mod-lua-resty-lrucache" ];
 provides = [ "nginx-mod-lua-resty-core-any" ];
-sha256 = "0ef2f38cf96c5dc356ea275f14588b65959ffaaa3964cf54d5da996e6d68197a";
+sha256 = "923df020306eb7138489230e1c6745641ba4c888637e96390e245e160c10c786";
 };
 nginx-mod-lua-resty-lrucache = {
 version = "1.30.7-r1";
 filename = "nginx-mod-lua-resty-lrucache-1.30.7-r1.apk";
 depends = [ "libc" "luajit2" ];
 provides = [ "nginx-mod-lua-resty-lrucache-any" ];
-sha256 = "f9d42736f1a87c51d7d70f6718af5929214b6b7de2a55c66d8e54bf1ffc0144d";
+sha256 = "405263bf581bef91be7351ca7883fefce3f95de224fa2b8bace5abadf112dc73";
 };
 nginx-mod-luci = {
 version = "1.30.7-r1";
 filename = "nginx-mod-luci-1.30.7-r1.apk";
 depends = [ "libc" "nginx" "nginx-mod-ubus" "uwsgi" "uwsgi-luci-support" ];
 provides = [ "nginx-mod-luci-any" ];
-sha256 = "d2a85c7b5a56e88869a8b6023405e009c6c3d33e17cedafbdc226e98ce32468c";
+sha256 = "b491d99848dcb46fcb8ba5b43e15186da68fb3f0efb9ded8e95c4d0ddfa7b451";
 };
 nginx-mod-naxsi = {
 version = "1.30.7-r1";
 filename = "nginx-mod-naxsi-1.30.7-r1.apk";
 depends = [ "libc" "nginx" ];
 provides = [ "nginx-mod-naxsi-any" ];
-sha256 = "97794025004d1ab8e006568b31f5bf98a1c07984291ddd82a1854a70a3c910aa";
+sha256 = "d458314e027c70a403fc4f17f2ea7748178f428fe0db72b3811140845e4002ac";
 };
 nginx-mod-njs = {
 version = "1.30.7-r1";
 filename = "nginx-mod-njs-1.30.7-r1.apk";
 depends = [ "libc" "libpcre2" "libxml2-16" "libxslt" "nginx" "zlib" ];
 provides = [ "nginx-mod-njs-any" ];
-sha256 = "a58c1a2c92f0f0e00a3548ab6cddee451a7866a7b7e0fbbb26d57d107db26e3f";
+sha256 = "afc5f0bf2bb3d3e6a63af597124ef698e23f7bde6661d478297eb83fb7c0894e";
 };
 nginx-mod-rtmp = {
 version = "1.30.7-r1";
 filename = "nginx-mod-rtmp-1.30.7-r1.apk";
 depends = [ "libc" "nginx" ];
 provides = [ "nginx-mod-rtmp-any" ];
-sha256 = "1f0f6bc473a753d9005d71072bbfbcc66b9950df6a48b36574a1ba67acc6ed67";
+sha256 = "b92e1d2c4d7ca46bdf5fd6b65fc9d394288d9071469d199c5f3e922bcc5f08c4";
 };
 nginx-mod-stream = {
 version = "1.30.7-r1";
 filename = "nginx-mod-stream-1.30.7-r1.apk";
 depends = [ "libc" "nginx" ];
 provides = [ "nginx-mod-stream-any" ];
-sha256 = "d87cbaae7f30d006946b4c9b8dc708372685497a706804aa7bcc52248a0169a7";
+sha256 = "1cd25eda1f117da6b51b10fbeb9e095abf6e194f2cbabd1bd2a0ae7b4a037ea3";
 };
 nginx-mod-ts = {
 version = "1.30.7-r1";
 filename = "nginx-mod-ts-1.30.7-r1.apk";
 depends = [ "libc" "nginx" ];
 provides = [ "nginx-mod-ts-any" ];
-sha256 = "b92343136be843f6d96b51d7c607515ee67f54a4cf779b6843804beb39f7a171";
+sha256 = "bd998f72a450a9d2e0c9525a384e7d5bb3c11d2fab46ea37657c59ac3a8c8c08";
 };
 nginx-mod-ubus = {
 version = "1.30.7-r1";
 filename = "nginx-mod-ubus-1.30.7-r1.apk";
 depends = [ "libblobmsg-json20260213" "libc" "libjson-c5" "libubus20251202" "nginx" ];
 provides = [ "nginx-mod-ubus-any" ];
-sha256 = "6232768ac9b39bd1b4854b7c3b67266e562b3b5a5d9cc1cc67d18c5c292d49c5";
+sha256 = "38f4fb69a452af0dc617491fdbd6eb859099201fca849ed2e6261cf15a711d18";
 };
 nginx-ssl = {
 version = "1.30.7-r1";
 filename = "nginx-ssl-1.30.7-r1.apk";
 depends = [ "libc" "libopenssl3" "libpcre2" "libpthread" "libxml2-16" "nginx-ssl-util" "zlib" ];
 provides = [ "nginx" "nginx-ssl-any" ];
-sha256 = "249deb012a0afdc6a9b9625398595082ff796a210621ba0b7d001c2257d54ad8";
+sha256 = "16c5f22fda2909f22ae105f5b3af0bc03db7877132bee79516785da3b8578bd2";
 };
 nginx-ssl-util = {
 version = "1.7-r3";
@@ -17483,7 +17483,7 @@ version = "2.19.0-r3";
 filename = "node-javascript-obfuscator-2.19.0-r3.apk";
 depends = [ "libc" "node" ];
 provides = [ "node-javascript-obfuscator-any" ];
-sha256 = "fc5ee4d8dd289b60e7322b97f4a7a09b5d7e4eefd4d886cf4e3a6a6d5df4c25d";
+sha256 = "1b03c1f06c6befd82245ab48f8b7a11b3d28463e0b3766e4b83b7f003cae6f79";
 };
 noping = {
 version = "1.10.0-r3";
@@ -17546,7 +17546,7 @@ version = "4.36-r1";
 filename = "nspr-4.36-r1.apk";
 depends = [ "libc" "libpthread" ];
 provides = [ "nspr-any" ];
-sha256 = "caf3b2d430f58b4eb8d763612aebbd09559ba7fb3c54573fba580f58e5b80906";
+sha256 = "3e1897e7d5e689f04c6bc8f0cd56792bcbd57180697e3613c962515a6a531d67";
 };
 nss-utils = {
 version = "3.112-r1";
@@ -17567,21 +17567,21 @@ version = "2022.10.3-r1";
 filename = "ntfs-3g-2022.10.3-r1.apk";
 depends = [ "kmod-fuse" "libc" "libpthread" ];
 provides = [ "ntfs-3g-any" ];
-sha256 = "086ba23ebda85a4faeb835a3376bccceea60bd75d842151011e56eac3b526bb6";
+sha256 = "0a32c2e9300efadd8528fb04645ffe7198a7644734f6ae1ab794d1aa27c30e23";
 };
 ntfs-3g-low = {
 version = "2022.10.3-r1";
 filename = "ntfs-3g-low-2022.10.3-r1.apk";
 depends = [ "libc" "ntfs-3g" ];
 provides = [ "ntfs-3g-low-any" ];
-sha256 = "12d47e5e1f04b2a92f412a26bb071f852cb6be64f5e8edd991542e09ac4633f0";
+sha256 = "403a212d7e17155f43f00c271067f2fc59f5be052352dd20776170461a03e732";
 };
 ntfs-3g-utils = {
 version = "2022.10.3-r1";
 filename = "ntfs-3g-utils-2022.10.3-r1.apk";
 depends = [ "libc" "libgcrypt" "libuuid1" "ntfs-3g" ];
 provides = [ "ntfs-3g-utils-any" ];
-sha256 = "b6881a34c25968777c081720df2892cd0dd9597f436f6cff03a6d1ba288a4218";
+sha256 = "a79c722392ec81d9517d996d39dc3b51789a46c19ebd1b2eb223a9be8667e9d3";
 };
 ntp-keygen = {
 version = "4.2.8_p18-r3";
@@ -21949,7 +21949,7 @@ version = "13.0.6-r2";
 filename = "prosody-13.0.6-r2.apk";
 depends = [ "libc" "libidn" "liblua5.4-5.4" "libopenssl3" "lua5.4" "luaexpat5.4" "luafilesystem5.4" "luasec5.4" "luasocket5.4" ];
 provides = [ "prosody-any" ];
-sha256 = "0a2918905fa37852ea421c5dcdcc9f50e333f65479cda5f60dbf3f5523dbe2e4";
+sha256 = "68641d2b3c6bd8fd1e64b27c2c7fb6bdafa3477a9fd07dc016e9e5a03c1a2325";
 };
 proto-bonding = {
 version = "2021.04.09-r1";
@@ -22614,7 +22614,7 @@ version = "46.0.6-r1";
 filename = "python3-cryptography-46.0.6-r1.apk";
 depends = [ "libc" "libopenssl-legacy" "libopenssl3" "python3-cffi" "python3-email" "python3-light" "python3-urllib" ];
 provides = [ "python3-cryptography-any" ];
-sha256 = "e2992e20a2f95c3c23ac1e6b55767b02cddd745bec70ac6a251d3f53c7ad6e59";
+sha256 = "4889c814bad7b988e95f78f424e7b4264349545c7a96e0cbce3c5db0e92186e5";
 };
 python3-cryptography-src = {
 version = "46.0.6-r1";
@@ -23118,7 +23118,7 @@ version = "1.8.0-r1";
 filename = "python3-frozenlist-1.8.0-r1.apk";
 depends = [ "libc" "libstdcpp6" "python3-light" ];
 provides = [ "python3-frozenlist-any" ];
-sha256 = "3d90934ed19bccad4d253c44058e44e20bccaab1fe62c6a969602fce89c6d12e";
+sha256 = "a898d6c87e910004b65382f73d6962ffea82e012d8f1dca09d87c239ab20ee7e";
 };
 python3-frozenlist-src = {
 version = "1.8.0-r1";
@@ -23678,7 +23678,7 @@ version = "3.10.12-r1";
 filename = "python3-orjson-3.10.12-r1.apk";
 depends = [ "libc" "python3-light" ];
 provides = [ "python3-orjson-any" ];
-sha256 = "c4a64771ddbfa0d7331d461e8e79d5fbd4b6d2380cf0d1af104ae1db63fc72a7";
+sha256 = "cad8bd90a71df92936dca2c1d025c5f4c86e92997402c4ed35413078afecd3e2";
 };
 python3-orjson-src = {
 version = "3.10.12-r1";
@@ -25239,7 +25239,7 @@ version = "5130-r6";
 filename = "ripe-atlas-common-5130-r6.apk";
 depends = [ "libc" "libopenssl3" "openssh-client" "openssh-keygen" ];
 provides = [ "ripe-atlas-common-any" ];
-sha256 = "c8dd49b162aa91352c067217a1972cbef6df1ebd11f179b2e099d7a4a26beaf3";
+sha256 = "f3e935399ea6b90219aa4b04554a9ae57dad92154dd34e44db6e047db8730fc8";
 };
 ripe-atlas-probe = {
 version = "5130-r6";
@@ -25274,14 +25274,14 @@ version = "4.0-r2";
 filename = "rp-pppoe-common-4.0-r2.apk";
 depends = [ "libc" "ppp" ];
 provides = [ "rp-pppoe-common-any" ];
-sha256 = "2ebb44ea2ac153198d6805df8c1f33657f2490ef8673624b362b07db30810c25";
+sha256 = "790ef630871a37c0ffb085e32285309aa430c03430cdebaa5190f3e94d4cb1c8";
 };
 rp-pppoe-server = {
 version = "4.0-r2";
 filename = "rp-pppoe-server-4.0-r2.apk";
 depends = [ "libc" "ppp-mod-pppoe" "rp-pppoe-common" ];
 provides = [ "rp-pppoe-server-any" ];
-sha256 = "e4d47d66d99f32a0019008b1bd524b18b7356c80fc8b704f389148aecaf0ed31";
+sha256 = "d8315b2387c213fb6de484b846af4e599afaa776f8978c5d20a1293755d94486";
 };
 rpcbind = {
 version = "1.2.6-r2";
@@ -25295,7 +25295,7 @@ version = "20250823";
 filename = "rpcd-mod-lxc-20250823.apk";
 depends = [ "libc" "liblxc" "rpcd" ];
 provides = [ "rpcd-mod-lxc-any" ];
-sha256 = "20c51f2403e3b3328befa31ac6c9e16a455316e4f9c1af9245503c02090aa804";
+sha256 = "405bafe68ded42d27475ee52a4975f4ea7fa5603dc9e30a6db5bd5a7fc4765e4";
 };
 rpcd-mod-wireguard = {
 version = "2";
@@ -27654,7 +27654,7 @@ version = "1.1-r1";
 filename = "sockread-1.1-r1.apk";
 depends = [ "libc" ];
 provides = [ "sockread-any" ];
-sha256 = "1228a43acd08f487ed15a8177e45ea061b370d64461cac99560b3680474cd7ae";
+sha256 = "3ba46519c697b4615cadd616940ee61abd3a7be9a8817e6e7651b7b200f4828c";
 };
 socksify = {
 version = "1.4.4-r3";
@@ -27773,7 +27773,7 @@ version = "1.1.0-r1";
 filename = "speedtest-netperf-1.1.0-r1.apk";
 depends = [ "libc" "netperf" ];
 provides = [ "speedtest-netperf-any" ];
-sha256 = "b4299565fec41ef508878c7822d4bdc2619900815662b585288f251c28e768bd";
+sha256 = "d7b70b8b813d8167d7ff9516fd060d43070ed458a28faf7252d2d833f8f93be7";
 };
 speedtestcpp = {
 version = "1.20.3-r1";
@@ -28669,7 +28669,7 @@ version = "1.9.17_p2-r1";
 filename = "sudo-1.9.17_p2-r1.apk";
 depends = [ "libc" ];
 provides = [ "sudo-any" ];
-sha256 = "073b5532c40427dd5ba7b6d3354a5f9a04ceb08802c3ee3a91ddf26d98a3f726";
+sha256 = "04274ec94d7c40b3de258b2d27949939d4bc6b8daa41f83aee40a49ae61630c3";
 };
 sumo = {
 version = "1.23.1-r2";
@@ -28802,7 +28802,7 @@ version = "1.35-r1";
 filename = "tar-1.35-r1.apk";
 depends = [ "bzip2" "libacl" "libattr" "libc" "libzstd" "xz" ];
 provides = [ "tar-any" ];
-sha256 = "a63f7de4271aa54018879fd3da5761ac23b454e54d5461643c67f15250d6c4a7";
+sha256 = "6de8a5fa2f69cc4889725e54c7fbfbc7b2b95dce55e1fff2d9a60bf1fa03dd8b";
 };
 taskwarrior = {
 version = "2.6.2-r1";
@@ -28956,903 +28956,903 @@ version = "4.1.0-r2";
 filename = "tesseract-data-afr-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-afr-any" ];
-sha256 = "c7c60f75a86e7c46924d1d132d49d4a17281600188d0a36a67929757e7d4bc25";
+sha256 = "e9fd04f067ee5307523359bbcf11c7675cbec948b5b37d2222db241c58cbf470";
 };
 tesseract-data-amh = {
 version = "4.1.0-r2";
 filename = "tesseract-data-amh-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-amh-any" ];
-sha256 = "dc064b88069de1b42ac35322dd9ed38e206ce28b25b48b1e5606369b52b3a23f";
+sha256 = "c2c2e2546d70f50a6a9cd7023575d5b54f6d86d16427c6f9b040788ca2025d10";
 };
 tesseract-data-ara = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ara-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ara-any" ];
-sha256 = "ecd1b5b9c226b1c200877c34a8ab269a89afa8628101a4addd9950af46ed6cf7";
+sha256 = "d87d4aba030e005b918efab555fa74d3266c2631e93e89e3f75bb816fcf66e14";
 };
 tesseract-data-asm = {
 version = "4.1.0-r2";
 filename = "tesseract-data-asm-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-asm-any" ];
-sha256 = "e8136fe51efa02c69c3d70dcacf77adea24795ed979d54edf4544948e984812b";
+sha256 = "bd512306897429fa1ae875cfa4f938c37bfc178140202ac820a67b9d6942473a";
 };
 tesseract-data-aze = {
 version = "4.1.0-r2";
 filename = "tesseract-data-aze-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-aze-any" ];
-sha256 = "28d123a2706ae89f8d265c8f0a9e1e88f73c23b83f32e6173610799510044a30";
+sha256 = "268b72f5249e51617ff92867b3419b6df081944914caf1b6b008d088d770e87a";
 };
 tesseract-data-aze_cyrl = {
 version = "4.1.0-r2";
 filename = "tesseract-data-aze_cyrl-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-aze_cyrl-any" ];
-sha256 = "1221f7f01b42da3c5f1f3109589902801f728f9c067fdc1523522f5e0efa8c4c";
+sha256 = "58f86e8e88f224e42ff347988bd3c00ed0522f632c73a1180bd334ed6dae2514";
 };
 tesseract-data-bel = {
 version = "4.1.0-r2";
 filename = "tesseract-data-bel-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-bel-any" ];
-sha256 = "f19289d0325c18fd52b9ef299bc58667851c3b95212b069b43b6bf8658860ae1";
+sha256 = "e89116981d2d660eacda927047a5e4b5a86277bc46883e8353c032b7c166861e";
 };
 tesseract-data-ben = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ben-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ben-any" ];
-sha256 = "0aada899d96dc01c8ccf552dcb8b382572764c0a531b7a506b40200f04daba78";
+sha256 = "575adc86772052c3d35ec696af1ecf4d66edd4ed8af13d79c7b4e1ea2ac5477e";
 };
 tesseract-data-bod = {
 version = "4.1.0-r2";
 filename = "tesseract-data-bod-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-bod-any" ];
-sha256 = "d637c319a8101b39b6cdce9da2dca56065c9b981c3f4b152e8fa9d05241f1a5b";
+sha256 = "8cb2eda95e230ffa7439e1d673d1e47ff4db059d49fbadef1fab29cea8bf62ba";
 };
 tesseract-data-bos = {
 version = "4.1.0-r2";
 filename = "tesseract-data-bos-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-bos-any" ];
-sha256 = "6e087cc154dd4b447abe0584962564b0a200ed0456bbe4f5c0d97387fea8566a";
+sha256 = "b8dcdae45f34e1429408b944a418ba0927ad6d7ffe9fd730c27027fe2f8fcb1b";
 };
 tesseract-data-bre = {
 version = "4.1.0-r2";
 filename = "tesseract-data-bre-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-bre-any" ];
-sha256 = "6eb1ba8bd2997bd117b7c6ceab2edfdad240d23c9d6ceb21bc788311ba798574";
+sha256 = "b4f3ac948cf4666a46834c2a7efd8b4078a7e16df5dd3f7af9c21d6f7038d662";
 };
 tesseract-data-bul = {
 version = "4.1.0-r2";
 filename = "tesseract-data-bul-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-bul-any" ];
-sha256 = "be5761bbbb925621e6fa480fe5993f7533efa079372841e12ad6826b4dd2fd16";
+sha256 = "9e181a0c2e94589c3a594664789f464a12c0e38d2e2fce1eb932b45bf4e385b0";
 };
 tesseract-data-cat = {
 version = "4.1.0-r2";
 filename = "tesseract-data-cat-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-cat-any" ];
-sha256 = "73215ae4a22e693e8088f5df7b508a391e28cd79aab24e6fa29d311508f18f47";
+sha256 = "ba91ce73b62e80566d50ea23ea370fd0194e423a13f4378062e4f0847fbfa6e1";
 };
 tesseract-data-ceb = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ceb-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ceb-any" ];
-sha256 = "c21ce56e77e3dfd7e13f0505d406b2d04230e370f8e5cb473105a380aa7bd1ba";
+sha256 = "dd2fc5c5bf619d0c6e2510ab99c30249c68102acf03d5599a8796a996b35ddaf";
 };
 tesseract-data-ces = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ces-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ces-any" ];
-sha256 = "5327cf6f2f9cd34d98359cd52f9f7a882b9bd93d0f9324ac4635c97b387c7cae";
+sha256 = "63423ea7056189b7ec5757994ee5219c942515aa528eef9e33e8ea5a96319d58";
 };
 tesseract-data-chi_sim = {
 version = "4.1.0-r2";
 filename = "tesseract-data-chi_sim-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-chi_sim-any" ];
-sha256 = "bf0448b6215a2b4159f89b32499feb31ce725ec79ccd3e8ab81408de1c5280c4";
+sha256 = "4c6913c334e18eae3984b1054de4c4fd3d88d0eb93fe2788d6d933d61231a220";
 };
 tesseract-data-chi_sim_vert = {
 version = "4.1.0-r2";
 filename = "tesseract-data-chi_sim_vert-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-chi_sim_vert-any" ];
-sha256 = "48163e2e16e56280326d00048e24f610d045010a4d6dc6f4fa6518d8b66e1793";
+sha256 = "735dc9b741ecd67ad853a730366aa88335b1d6b3c7722e0c1e315fd7be934da7";
 };
 tesseract-data-chi_tra = {
 version = "4.1.0-r2";
 filename = "tesseract-data-chi_tra-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-chi_tra-any" ];
-sha256 = "b11d6e894ae7d93fa5411d37888127a0639e2bc560b9ccff1473f92d03fe9be2";
+sha256 = "9cb9cfb6aa9a83a55e3888cec0f7a002575f932847a8ef747f70aa0442dae762";
 };
 tesseract-data-chi_tra_vert = {
 version = "4.1.0-r2";
 filename = "tesseract-data-chi_tra_vert-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-chi_tra_vert-any" ];
-sha256 = "1121759eac60a346d3f9043630a937078fe3866ebe91d40219ad17358a6fce9f";
+sha256 = "18d5671cc42c4eaf3c9809956a90864e42987b2519d1153898470e10232a048b";
 };
 tesseract-data-chr = {
 version = "4.1.0-r2";
 filename = "tesseract-data-chr-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-chr-any" ];
-sha256 = "36a3a1738caff5a1db1d4991d206a189573f83e857747111642ff4d1186439cb";
+sha256 = "1dfcc0c24d5fe805a3ce5f4fbc99ad500eef20aa610b72d0f0d435f937518d9e";
 };
 tesseract-data-cos = {
 version = "4.1.0-r2";
 filename = "tesseract-data-cos-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-cos-any" ];
-sha256 = "d6ceaf2b27a12db5e715b17ac11823dd82d727a46c0a0058a21f8f1a88a46969";
+sha256 = "64960852a0d56b5d7cc78a66a577e29aaf48ebea64d2958bdf979593ef300479";
 };
 tesseract-data-cym = {
 version = "4.1.0-r2";
 filename = "tesseract-data-cym-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-cym-any" ];
-sha256 = "88a8fe1198e24aeee30846c5926f6e85a54b9b4da07b5f47bded8cef2d047248";
+sha256 = "7c6f1d8bee249de1b30fc1cb437cf1ccc65a62c4e6863f158606048046030881";
 };
 tesseract-data-dan = {
 version = "4.1.0-r2";
 filename = "tesseract-data-dan-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-dan-any" ];
-sha256 = "e7c7b0948f6d7e36f117efaf56e4ebaec5bb2b25bb31b783dbffed97927adccf";
+sha256 = "28a20b3b55b108b3831096e02764e50ac46fd41c03f789b60cef549434d78efe";
 };
 tesseract-data-dan_frak = {
 version = "4.1.0-r2";
 filename = "tesseract-data-dan_frak-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-dan_frak-any" ];
-sha256 = "396f9cb63202cabb11171ab47f524a7db1743dc83fba1b2306f9206c347ca5ba";
+sha256 = "bedc0d354f5c7dd06786e1f9ecb6fc33fda6954eaf7dd38dd6d8a1d3dbde5a4d";
 };
 tesseract-data-deu = {
 version = "4.1.0-r2";
 filename = "tesseract-data-deu-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-deu-any" ];
-sha256 = "a69ef2c72f9caab92a63f11bb3f7d4083f4ecc146b414369b1e9f282445817cb";
+sha256 = "da766d1dfe4b63d677a20fffed9f1a64792eda6d22ee1506859e1b7ce84ede6c";
 };
 tesseract-data-deu_frak = {
 version = "4.1.0-r2";
 filename = "tesseract-data-deu_frak-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-deu_frak-any" ];
-sha256 = "1e79d5700b751bede000b12daa1cb768c72f198336f07901ad6d02ce3e75a987";
+sha256 = "7dd678447c84333dbc1043e6057821ed710b35174065e3c0c9315e428b04b306";
 };
 tesseract-data-div = {
 version = "4.1.0-r2";
 filename = "tesseract-data-div-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-div-any" ];
-sha256 = "5f6162f46726b2d22eb44568d5b0b9bc51694dc6ded83779eca1a572e13bf986";
+sha256 = "edb9f4bd050561f7c51e34638e1d10458a21b0027d92fc3498ac43a3d871487e";
 };
 tesseract-data-dzo = {
 version = "4.1.0-r2";
 filename = "tesseract-data-dzo-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-dzo-any" ];
-sha256 = "bf07031753cc5229ee9126a08e10e1a09d337fce0495ba94d15dbbbbceb4bf0e";
+sha256 = "6aea9badf5b6dd2083512da4390413adbf3668c17ec4833b363ff34593cb5f8e";
 };
 tesseract-data-ell = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ell-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ell-any" ];
-sha256 = "45cd276bae32e1f11211e9c8c1ea271f72313c6c2c446b04251a3d7248359144";
+sha256 = "a57197d9ab4687658257d3a08766283c929d330ef09e79cac38c0f65119e5ea7";
 };
 tesseract-data-eng = {
 version = "4.1.0-r2";
 filename = "tesseract-data-eng-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-eng-any" ];
-sha256 = "d2acd00681e28a6b9e7ac7ec343e65a781fd44e5b347741dee1125292e6cc6a4";
+sha256 = "0ef119fd7cf6e42bc2d99dea010cd1d096a814f1cb138ef88c08d1402c8b128c";
 };
 tesseract-data-enm = {
 version = "4.1.0-r2";
 filename = "tesseract-data-enm-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-enm-any" ];
-sha256 = "53953386c74857bc4aae0610a179a0a82fd372e68fc73e7153cd360b69632236";
+sha256 = "855704d13d98be8e64fc92029d7328647c4543f1c7c3beff11b6b14850f48fc1";
 };
 tesseract-data-epo = {
 version = "4.1.0-r2";
 filename = "tesseract-data-epo-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-epo-any" ];
-sha256 = "ed1cfd8bb7c1d0ea09a884368d201acf4a7c1d51462239a8f1f0cef5c0632dc8";
+sha256 = "23aba362dfd1e51040a397044115ad55388547d86060a21b1771a7c3ba65c339";
 };
 tesseract-data-equ = {
 version = "4.1.0-r2";
 filename = "tesseract-data-equ-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-equ-any" ];
-sha256 = "5e4c11ef0f1a86b846000f9222e07f1217b725efb3734eb919a8e467f6babc97";
+sha256 = "168f3381cc59bbe6036d76ba47e623093bda6661f950d53355c37640c94cf56d";
 };
 tesseract-data-est = {
 version = "4.1.0-r2";
 filename = "tesseract-data-est-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-est-any" ];
-sha256 = "ba0cb79a6704fcc3c24c135d1a91ac40a509c51676d932f17043238af06fb2cc";
+sha256 = "786853326a12abf5e030754ed937878be6efa0217ac8c7694e04345ba428dd6b";
 };
 tesseract-data-eus = {
 version = "4.1.0-r2";
 filename = "tesseract-data-eus-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-eus-any" ];
-sha256 = "1e00a0544e19135d69afb59d1e1153bbd0efe9ff773654c4dc84bc084b059865";
+sha256 = "7923b8dcefe6dbf06cda6ce39fe1ad5fc149c566fbcc624191e8aec4f1ec408d";
 };
 tesseract-data-fao = {
 version = "4.1.0-r2";
 filename = "tesseract-data-fao-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-fao-any" ];
-sha256 = "9585b834edc3cc1273806e7e54ecce33fcf45e8225bf8bc5ce6c8a5651615658";
+sha256 = "7ea67e7a6cb7418ac901765ecd1616add2c3a351db871c0cc6ce086eec03adb4";
 };
 tesseract-data-fas = {
 version = "4.1.0-r2";
 filename = "tesseract-data-fas-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-fas-any" ];
-sha256 = "bc03904833dbc4001545200c71bfb818dd21976235233bf40561161a5b9e5713";
+sha256 = "7b2b3d083dc948acd298e44cd69c389b31f702de8192b4ccea21ff154621e868";
 };
 tesseract-data-fil = {
 version = "4.1.0-r2";
 filename = "tesseract-data-fil-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-fil-any" ];
-sha256 = "99bb96654f86b4211ba0f0914185953e1fe981d71c859b3f7a558f29f317dbc6";
+sha256 = "565d073c81a96973c88706967567e020ec83da12f4187300d7181ef942e26107";
 };
 tesseract-data-fin = {
 version = "4.1.0-r2";
 filename = "tesseract-data-fin-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-fin-any" ];
-sha256 = "06c55dc59d650ff9254b4a9029465502c135848a9e75c83a8afc0d846c2a3c40";
+sha256 = "ce4f69a93ef3db773d3774f184fcccb6bc585616f1faf13561c56d25c2d7219b";
 };
 tesseract-data-fra = {
 version = "4.1.0-r2";
 filename = "tesseract-data-fra-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-fra-any" ];
-sha256 = "a000f97514ed65759bc07ae9fb02971b5a5737f61d6a9fbaeb3e9ef0661f51c3";
+sha256 = "c7e6850871fc3fb4b525b09edeecbdb66f1349f351363cf106395eb12b7acb7c";
 };
 tesseract-data-frk = {
 version = "4.1.0-r2";
 filename = "tesseract-data-frk-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-frk-any" ];
-sha256 = "1ed7e930a5f9a7eb88465c02493aef65acce246ae8f529491c7b26469bb60d61";
+sha256 = "87acee4b763a1d3a2db6a36e3f9b14ebe7e65a15f14a90f15eed47a5d2bdc743";
 };
 tesseract-data-frm = {
 version = "4.1.0-r2";
 filename = "tesseract-data-frm-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-frm-any" ];
-sha256 = "460b4f6f4a41fd4330be635349bb0bf77144753b6d1876aaeeace7defb1437c7";
+sha256 = "a05b24ced010225f63c6463e92d1d9289028857b5af6f54379240504a518f690";
 };
 tesseract-data-fry = {
 version = "4.1.0-r2";
 filename = "tesseract-data-fry-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-fry-any" ];
-sha256 = "46dda21e7eae7adf5a8e93b416deb4e589a5e72d59980b540107ac1c1eb4154c";
+sha256 = "b2b655c2afd71ff8d687f8cd030d4591dd9e9928cc95bbe8cbd79f05d2bc1a42";
 };
 tesseract-data-gla = {
 version = "4.1.0-r2";
 filename = "tesseract-data-gla-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-gla-any" ];
-sha256 = "71a54c42a0bf6160f8181158d872bbb207c565c3c63f367aa775593cbaa0fb29";
+sha256 = "dcd85f64bfb55818594177d83ec19715db901a4e99f969f55a02affdfa696954";
 };
 tesseract-data-gle = {
 version = "4.1.0-r2";
 filename = "tesseract-data-gle-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-gle-any" ];
-sha256 = "feee3b1e89e0f2a86b5d1ceeecaed04abc58e7759083f169f78487bc6ffdeba4";
+sha256 = "5be47ce8dd1031b3b958fbd0c59954f10cdb6cd0088f6db387347711c098ec02";
 };
 tesseract-data-glg = {
 version = "4.1.0-r2";
 filename = "tesseract-data-glg-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-glg-any" ];
-sha256 = "fa74feb19751614d72ec8b547c81780b36d41ba4e3feb5a0c3ccb825a28d43f5";
+sha256 = "0d2d4ea455e65438c16a87e0b3004899c1131f0833266feb1e35a15122e82f08";
 };
 tesseract-data-grc = {
 version = "4.1.0-r2";
 filename = "tesseract-data-grc-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-grc-any" ];
-sha256 = "72ff24ba8c4384e1e99b00ccbf3d3326688d74b194d442df3cca914cde85e5f0";
+sha256 = "414268b282b1e930f2a0f2234d5f7b641250cffd7ac8e5276c50576dc78ff769";
 };
 tesseract-data-guj = {
 version = "4.1.0-r2";
 filename = "tesseract-data-guj-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-guj-any" ];
-sha256 = "068d1d34d586eb6410f98707362648a419900b0828a7c4349a99ac0c21b158c6";
+sha256 = "979fd3cb57e589bf5cfcec479b854a8efda53182631e34fbf340bfdc93ba8b73";
 };
 tesseract-data-hat = {
 version = "4.1.0-r2";
 filename = "tesseract-data-hat-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-hat-any" ];
-sha256 = "fb5bfdaa00ee9179e521464772f59611a5dc506b3e1961a8a69a12d27714c07b";
+sha256 = "e793458239dd1347d61ce1906c1afadd7ef89b93c5c470e2ca3bd954fff51d6e";
 };
 tesseract-data-heb = {
 version = "4.1.0-r2";
 filename = "tesseract-data-heb-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-heb-any" ];
-sha256 = "0c8c66e536955bd77bff2796def7d3a368ffc093595354e9b48aa73ca7e9e377";
+sha256 = "66d65685f0f350ba275edb6ae2cc725882bd1408213378d2a97a2b83efbce494";
 };
 tesseract-data-hin = {
 version = "4.1.0-r2";
 filename = "tesseract-data-hin-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-hin-any" ];
-sha256 = "b12d47fe3ac4ea81cef2925a0d252280038d26f0d11e8d807098637d8665d4f2";
+sha256 = "fc2804a6d21f9f169c6a24a50bbdcbf58ebca9a6917da5e7f1376cd7441bf2e6";
 };
 tesseract-data-hrv = {
 version = "4.1.0-r2";
 filename = "tesseract-data-hrv-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-hrv-any" ];
-sha256 = "7922110f80f43d7b625329d2210d9f237ed7325b03450ed6aa8826d164325e22";
+sha256 = "83200abbf14b8c3a33f1b30515f08daace7c9228979cb8b8d86b166f4eac502c";
 };
 tesseract-data-hun = {
 version = "4.1.0-r2";
 filename = "tesseract-data-hun-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-hun-any" ];
-sha256 = "29191734543da3111cc4331d5e6062f4f773219639c8d9524f222f955d6e0c68";
+sha256 = "0acafbf9b4caaa79945edd697f58ee51dd90f8c249f3c88576268e7d26991dee";
 };
 tesseract-data-hye = {
 version = "4.1.0-r2";
 filename = "tesseract-data-hye-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-hye-any" ];
-sha256 = "a5575898432077a717af55b504a256a050846544f08895d4876b2e1d8061e0c0";
+sha256 = "4bfa69866df47eac4175a2637fe9e848d3951c342cab9c9add02cb8b1189e802";
 };
 tesseract-data-iku = {
 version = "4.1.0-r2";
 filename = "tesseract-data-iku-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-iku-any" ];
-sha256 = "801c5aa7779417d434d0f28df11a00112366c234607fad106a31a2543e3c6584";
+sha256 = "5da7936967d96bd78d7775f52e67af383c8b5b542b1bae652ce96417534e98df";
 };
 tesseract-data-ind = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ind-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ind-any" ];
-sha256 = "cf264d3ea7b501a56447ef3632f75049eddcefb8ff8f28762582459195584e94";
+sha256 = "29976025c1a55ec0cdbf62ad092279b55b809fb8bb3fb4a7f056ca5832531486";
 };
 tesseract-data-isl = {
 version = "4.1.0-r2";
 filename = "tesseract-data-isl-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-isl-any" ];
-sha256 = "ac2ea8365c6f7bdd04eef8b131cccd33bb26a5e9ff93c1201c72142dbd90bce2";
+sha256 = "f13710cde44d20a5e45f22f5801c0e849b3f6b84dee165a0f75248018bbd621c";
 };
 tesseract-data-ita = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ita-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ita-any" ];
-sha256 = "4022341d6fb1de47dc1779655311b96fe9483ab8a6d072da84529c2ef37393ab";
+sha256 = "3b92637881d1deb7fd5f09334727669d6c6b9ad065c78947bf20a4c5f5b53a3c";
 };
 tesseract-data-ita_old = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ita_old-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ita_old-any" ];
-sha256 = "30f39992205640955915f30cd5ec391ee077849ffe52815a0541e98ff96ef196";
+sha256 = "49f5af4e89dc971afa0f088a148ab81b4c338f213f34996b2129c443d0b3e0c1";
 };
 tesseract-data-jav = {
 version = "4.1.0-r2";
 filename = "tesseract-data-jav-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-jav-any" ];
-sha256 = "678f1fe3f3ee1a7dc5151cfded610c37b1b6105502835622c7abee9be4b250c6";
+sha256 = "1979ff1ad08d52251add2a045f363507d331cd69e2b8fb0d46616eecc5e24dd4";
 };
 tesseract-data-jpn = {
 version = "4.1.0-r2";
 filename = "tesseract-data-jpn-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-jpn-any" ];
-sha256 = "7b5a79cc64460d5e0c24651e3200276f77ed4972c0d1fcc0316c6843c51ca3d4";
+sha256 = "cd44f321b7d5c9613292b4f1503675a7001e40588fa5aeb90738d5ce4aa2ad91";
 };
 tesseract-data-jpn_vert = {
 version = "4.1.0-r2";
 filename = "tesseract-data-jpn_vert-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-jpn_vert-any" ];
-sha256 = "a022f8fcb37ce796faa7f5d74015775d77d5b53408d59b1fd7b774f57f5bd6b1";
+sha256 = "379f892e79a0eadb03a5ba2ca75f3075032833048d66e5b29a8db0eaf7ca6ad2";
 };
 tesseract-data-kan = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kan-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kan-any" ];
-sha256 = "c4f13426a9593e2d7349e0aecc8bbd8b13f4ca60d6c9d8411497518264adf62d";
+sha256 = "a139afcfd158c61e27aaf0101e37c8f2a7ef4ddcd08dd0ebb853395d51d1ca7d";
 };
 tesseract-data-kat = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kat-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kat-any" ];
-sha256 = "bcc9b33f9f3aa039dd2dc94021c24249e837dea7b4e78abf88180f13ea715159";
+sha256 = "a682f75d242c97700cdd9fb9db4bf460edef5c5f245153ccfb72cda21a390cae";
 };
 tesseract-data-kat_old = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kat_old-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kat_old-any" ];
-sha256 = "8acb3d214f407ee214fba221a8f31f2b1ce1cfaa30aa5e353098b4b972202435";
+sha256 = "84bda7bd79063372397cc177d7620427948976ba5996065811c8d0d7d973fa6d";
 };
 tesseract-data-kaz = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kaz-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kaz-any" ];
-sha256 = "ecdc68384b69fdb9df669e1c9e0b43a05399b369e68425f581afde9349bd0088";
+sha256 = "7f14d85bb64a8f22d5d7da1ffd90b99f89d0160732097466b107087d7febeb26";
 };
 tesseract-data-khm = {
 version = "4.1.0-r2";
 filename = "tesseract-data-khm-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-khm-any" ];
-sha256 = "9e18d49bf472dc1933fa8e4ce2c070dd0a9b23801e2d7ae9312ececa60ab3803";
+sha256 = "496268c63f7c098db1727aacdfd287d0ca7cf504cd83060fd00e4f895a212950";
 };
 tesseract-data-kir = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kir-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kir-any" ];
-sha256 = "3513bbff082dabe92425b04dc3b14b7c73758233a868256fd66f2bc97e92fff8";
+sha256 = "4d724ca51ef364eff4575c968f7e92500e83d6fcdf29193553fada9a834aceb2";
 };
 tesseract-data-kmr = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kmr-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kmr-any" ];
-sha256 = "8d4554add6fa794a78c610c4fdd5be57855f28aef02b1ec0a929b52cad7182da";
+sha256 = "8e0ced06dc203fdd15fcf678a8063eeb6d7e9eec73773682c14c24650ac697f0";
 };
 tesseract-data-kor = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kor-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kor-any" ];
-sha256 = "5fab162cc111de93b14b6c9eab5b7672d9b7caaba886623e61318e904e1d686f";
+sha256 = "d28390463ea04beecef7fb2a2984a8366bbb8f4789ceb026fd99eb6030c887ea";
 };
 tesseract-data-kor_vert = {
 version = "4.1.0-r2";
 filename = "tesseract-data-kor_vert-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-kor_vert-any" ];
-sha256 = "e36530b12b521185f8b6d94fe6211ef3996a92c7e283a4a3b4183dfda4cf30d5";
+sha256 = "08c7f6e26c71b26a0ff95b53806089aabfbe791536ad14055e2997dc6c3f1b0e";
 };
 tesseract-data-lao = {
 version = "4.1.0-r2";
 filename = "tesseract-data-lao-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-lao-any" ];
-sha256 = "d0af276461d9997a086f7673ad3070f17830ee54990ec14e10c6f6237b0075d5";
+sha256 = "1d80877caca09577a5cd7978b88b42754406869a702b78cc27d170fad816c411";
 };
 tesseract-data-lat = {
 version = "4.1.0-r2";
 filename = "tesseract-data-lat-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-lat-any" ];
-sha256 = "87df4046ec663b90b010f70672f65ba9b8bf4d376731948caf9115076112f352";
+sha256 = "e6591d5213164f17edc91bc110d98089e34618b5bfddebecccc2e1c11873e2c0";
 };
 tesseract-data-lav = {
 version = "4.1.0-r2";
 filename = "tesseract-data-lav-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-lav-any" ];
-sha256 = "5ce58ec35e6f248eed1663ce234b8ba57d43472c3e7dd73ad7de59c1fa63bcaa";
+sha256 = "d28eb753313a475f254a96b02c86c12a0f5e2de05ba116107ddfcea1b6fdf11d";
 };
 tesseract-data-lit = {
 version = "4.1.0-r2";
 filename = "tesseract-data-lit-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-lit-any" ];
-sha256 = "9171f41770cefdf811947f449fd16d7006db446eff1c69f8641f375de168f826";
+sha256 = "f0ae98609b015d454e084f471e834eaab4cdaca08712a0707cb93bdeb3043b75";
 };
 tesseract-data-ltz = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ltz-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ltz-any" ];
-sha256 = "c806a81c36bfc21a855d0ea212bcbf68a8dc30dd41798d4ec7bc807e14d073c6";
+sha256 = "650516b8ec5d9a80ffb5b7b3f42cf24e6055232aa4c4842df7a47f891a4bfb1b";
 };
 tesseract-data-mal = {
 version = "4.1.0-r2";
 filename = "tesseract-data-mal-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-mal-any" ];
-sha256 = "33677e90b860c6ab2ed22e5769709bfa3a559928be609f982edaa8cd72146bea";
+sha256 = "64b866fc480b179b7487329bd88c49aadb1a4fe830db97c1c3e67bfbb67f41d5";
 };
 tesseract-data-mar = {
 version = "4.1.0-r2";
 filename = "tesseract-data-mar-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-mar-any" ];
-sha256 = "dfe406f950648c6026c684521fcc4bf78c928178d2d34dfeb01038604892c86c";
+sha256 = "58363ddbcd45f69ed00c72cda254e01af4932b67bcf21ff84f4f5ae31ad51f1c";
 };
 tesseract-data-mkd = {
 version = "4.1.0-r2";
 filename = "tesseract-data-mkd-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-mkd-any" ];
-sha256 = "4340d375f921c77e35fa1f74d22d0a57cd12d3b64800ff55fa32a3c0410af0b0";
+sha256 = "8d6a6280fab66f418435ce0b69efcab115a949cbe5ab78da759a78fad98c7197";
 };
 tesseract-data-mlt = {
 version = "4.1.0-r2";
 filename = "tesseract-data-mlt-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-mlt-any" ];
-sha256 = "b05cdd4d688a4a6000a9959ccf56d89a8929e216a6cacf24efba1a95b1c41f67";
+sha256 = "a614c8217213e03d402fa19fffbff70062ba4aa6ac98dc558a9b530547e739f4";
 };
 tesseract-data-mon = {
 version = "4.1.0-r2";
 filename = "tesseract-data-mon-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-mon-any" ];
-sha256 = "f60681d4d2a893221d43e2e816dd20ed9f272f56d8fc4da488d2399f3755c82f";
+sha256 = "3f1aa9ba61ea48b4240ec36e025d0afa783911feddc553694d682b1a76a1d974";
 };
 tesseract-data-mri = {
 version = "4.1.0-r2";
 filename = "tesseract-data-mri-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-mri-any" ];
-sha256 = "6128ad261c60a1181d4b4dcbd74bd43fe97af76466fa0a9d7823d57d6d382438";
+sha256 = "cb6cb31b8aa2a2824c888fc76a14e9602b759018439ccb021b3969e39cd4ee19";
 };
 tesseract-data-msa = {
 version = "4.1.0-r2";
 filename = "tesseract-data-msa-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-msa-any" ];
-sha256 = "dfc39ce828ea191a778e70b4b05e31a6bdf1b3991dc2ce303847e3210feec9f3";
+sha256 = "49e0077690a3df1b01a9dd98ff6541c8b199cb4158387edd2b9db230cd3d93d2";
 };
 tesseract-data-mya = {
 version = "4.1.0-r2";
 filename = "tesseract-data-mya-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-mya-any" ];
-sha256 = "15eabf38d1ff8676f0c1ef4bcfc83d7baf001d09e9300c777f128299243796b2";
+sha256 = "07cc937af4714c320c9e236eff4e49ec7a2df1ea7261b897a714a5a76d51aef3";
 };
 tesseract-data-nep = {
 version = "4.1.0-r2";
 filename = "tesseract-data-nep-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-nep-any" ];
-sha256 = "6217dde66e9140ef40e4be7cfa9f205281fde3fdb978b684e56ab0a071b758cc";
+sha256 = "eb77cf9ecd699a9a9e443fed29bbfb9a1127fed65f0d08e42e35e595fac21f00";
 };
 tesseract-data-nld = {
 version = "4.1.0-r2";
 filename = "tesseract-data-nld-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-nld-any" ];
-sha256 = "04037c834566c60b3da9ddbc67c9ea42bd5163d4a6a64863bb3d6678b83ef5d6";
+sha256 = "6377c18893c01f8313385c1dfe18a7c9315b97286104cbed84ee52168f29bdf7";
 };
 tesseract-data-nor = {
 version = "4.1.0-r2";
 filename = "tesseract-data-nor-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-nor-any" ];
-sha256 = "7d0b7897f7d75b6a09f34fcb6d8820538b668583f095d82559120e4e45f6aa2e";
+sha256 = "03fe4493b9d92143b7ad39cc1f66631391e61213f4abce4fc06f66ad996b8fd7";
 };
 tesseract-data-oci = {
 version = "4.1.0-r2";
 filename = "tesseract-data-oci-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-oci-any" ];
-sha256 = "5631e8e4c263593e15c310f076d45ffaa2af41562fd83eebf2b6ebdb5a1720f4";
+sha256 = "833d24966494f8a4ec10ae71f833ee00ff45604dcd2a7552a05c75352b51842e";
 };
 tesseract-data-ori = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ori-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ori-any" ];
-sha256 = "3b0cfea172188e4be05f9a41fe6f79f1a0bdbd6a2c3a5412dc21e3743873c2d4";
+sha256 = "945550fce7a6e1364f1ee9c8b2b1caaa2ef636daae2ad677cb47564f8c077636";
 };
 tesseract-data-osd = {
 version = "4.1.0-r2";
 filename = "tesseract-data-osd-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-osd-any" ];
-sha256 = "e1f5925849ead29f3a45691edcfaf57ff96cfaa15d3e184953a1afad312cbf72";
+sha256 = "2eb853e6de1b8d30882ecaafcfa0fde4e209438cce21f1e062dbd05efb2bb821";
 };
 tesseract-data-pan = {
 version = "4.1.0-r2";
 filename = "tesseract-data-pan-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-pan-any" ];
-sha256 = "d64bfca8ca4876b9791af73ebfd630e596cb92340a440a519f43f47df5433402";
+sha256 = "b9ed9b5e85168e98eeaf544b1f97eea90b7f86c156ac351c028b17455af16845";
 };
 tesseract-data-pol = {
 version = "4.1.0-r2";
 filename = "tesseract-data-pol-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-pol-any" ];
-sha256 = "68d54a8ce8bea696098180bb5909894ebf203cee4477da0486c51433e51e0aa2";
+sha256 = "f502e55b6697d55609b4d136d5b5a009a4eb08e03a680f064fadead1ce42c1e0";
 };
 tesseract-data-por = {
 version = "4.1.0-r2";
 filename = "tesseract-data-por-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-por-any" ];
-sha256 = "10cc892d40519e83a88d7ebded278a3a940618b9081219bc4afcec56505b4cec";
+sha256 = "6c649adcf5e21345d31c5e0743550736c958e54055bd5bc5d1c7a8810bdd09a7";
 };
 tesseract-data-pus = {
 version = "4.1.0-r2";
 filename = "tesseract-data-pus-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-pus-any" ];
-sha256 = "04fdbdd6e5064cc95101b83e8c2a520c8916a55ade56d864fc27981db6b6fa02";
+sha256 = "43d9abc33f1c450e2d1d1c8dfdeb57e75ee8c2f98406ca0a2fbb58fa8c9210c2";
 };
 tesseract-data-que = {
 version = "4.1.0-r2";
 filename = "tesseract-data-que-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-que-any" ];
-sha256 = "99036b820d5ddee4633a7bf2e483de8d993ac7faddcf1eeecaec406b7cd065cf";
+sha256 = "2e9d8a13f667d38c04debf5a06da874bfae9a146b20c05aeb7ee23a7fd1c31f3";
 };
 tesseract-data-ron = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ron-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ron-any" ];
-sha256 = "fddc684c25bd2de12a90f29605032d977f9bc31754f801a6a5798952a25b2bd1";
+sha256 = "c6dcccf44286a8dc12b36be97916555e8126e7f349075a850b50f2f64da5c374";
 };
 tesseract-data-rus = {
 version = "4.1.0-r2";
 filename = "tesseract-data-rus-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-rus-any" ];
-sha256 = "42f9930692c07f40adc252ec6b48b9528658d56b77816ca4658fee0ae1d8c439";
+sha256 = "8e3f53b24b7af5b5e81644ab31968e23dcb0f1f79c44eeb9ea5552f21711aa79";
 };
 tesseract-data-san = {
 version = "4.1.0-r2";
 filename = "tesseract-data-san-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-san-any" ];
-sha256 = "a53fad3bbfeed955014eaeed9fa4d95c131a4f0dce6e19833574b15acfb24422";
+sha256 = "8faeb69b30d3789bf8d9de666c25df32587c1fead67bbea02957539537e0f128";
 };
 tesseract-data-sin = {
 version = "4.1.0-r2";
 filename = "tesseract-data-sin-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-sin-any" ];
-sha256 = "c8544c7a14b5a2176c3ce71e467c953b95aac4640ac1de0b781866caf5f6702c";
+sha256 = "8cdfa07f4accc9589fce5e25b09f12f21053567cfd50b2376b6d14e8f186fe35";
 };
 tesseract-data-slk = {
 version = "4.1.0-r2";
 filename = "tesseract-data-slk-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-slk-any" ];
-sha256 = "179f50cd4de768c8117fa09f8d72b7bbd217f5190d2e5594e5335617debd5aff";
+sha256 = "96b0264fd92d6c24f00bd8f7b7bc00af745ec4cd86bc9dfd21219295fb2cfb44";
 };
 tesseract-data-slk_frak = {
 version = "4.1.0-r2";
 filename = "tesseract-data-slk_frak-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-slk_frak-any" ];
-sha256 = "2c77f690beeb4a8192b030bc78c659e75abef879f03adc21aa1256fef7bf2eb9";
+sha256 = "582d1f8b64fd2e6e94725837c1e7021961132944c138cc4c3052f4ce273a50a9";
 };
 tesseract-data-slv = {
 version = "4.1.0-r2";
 filename = "tesseract-data-slv-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-slv-any" ];
-sha256 = "d5c5acb0eb57adc16a8f66ba7aff994a29aa9d9b8602711df486d4902631ddbb";
+sha256 = "e7d310d69f923ee3e45d7c3b25c617f7b975d0442ccae252de15cf051a26dd9e";
 };
 tesseract-data-snd = {
 version = "4.1.0-r2";
 filename = "tesseract-data-snd-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-snd-any" ];
-sha256 = "9ac91135b00112e2cf16bcf85274bc3cd0b232c58805b439f07c5607fea1bcbb";
+sha256 = "4a195af8101d6a2bcdd0ee968b6da692b183f36ce447eaec9ad759bd11491a70";
 };
 tesseract-data-spa = {
 version = "4.1.0-r2";
 filename = "tesseract-data-spa-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-spa-any" ];
-sha256 = "91e1b1e5978776d553455b3968da3fc18a889ea1175bbb07f8eb1616609532eb";
+sha256 = "5bc672779c5ccf1761a84bccbe3d57d3bc7d08931376cbc50d644cdb89e0dbd4";
 };
 tesseract-data-spa_old = {
 version = "4.1.0-r2";
 filename = "tesseract-data-spa_old-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-spa_old-any" ];
-sha256 = "33a6531fd1d52cc55f38e54178fc4d2e423be4fef87155548d36d14760c3025a";
+sha256 = "b6101d74a4fe72dfa23e57c3543d56d48ce8fc82305aadb270de8ee34fde437d";
 };
 tesseract-data-sqi = {
 version = "4.1.0-r2";
 filename = "tesseract-data-sqi-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-sqi-any" ];
-sha256 = "dbeda8d23c6fa236d442b4d80b105288fc4d014608446b0a1247ac9ccf77c707";
+sha256 = "f71518bdc0ce37d42bfe3d49638d1b61749debd73ac3bc78d1ad2e522afa365c";
 };
 tesseract-data-srp = {
 version = "4.1.0-r2";
 filename = "tesseract-data-srp-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-srp-any" ];
-sha256 = "c8e47b1f3339733b1ca0a847770338107f0d9e30f5bec94bdf28fb5ca31d73e3";
+sha256 = "c4375005c3ea11e9f4e5fe3ac94530e1e769aa574cd19a69a7725ed10f43214f";
 };
 tesseract-data-srp_latn = {
 version = "4.1.0-r2";
 filename = "tesseract-data-srp_latn-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-srp_latn-any" ];
-sha256 = "4a8298cf589a2adc2c16c2efe6336eb55d809c1bc66d8e5d6b4673d606acb387";
+sha256 = "e5862d680a820ce90ea06e0e118d77db8a6c2eab5dd1dda76173dd073c3b4a77";
 };
 tesseract-data-sun = {
 version = "4.1.0-r2";
 filename = "tesseract-data-sun-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-sun-any" ];
-sha256 = "f2bea155e8f73ebdd7faeb4f9af67b71602f5e321e4d643db522b6e410f08a63";
+sha256 = "a00080b0ec81c8d56baa87901269029466260abc324b4340faf1d8af442a0267";
 };
 tesseract-data-swa = {
 version = "4.1.0-r2";
 filename = "tesseract-data-swa-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-swa-any" ];
-sha256 = "bfe06d0e64c9ef90f2e94cffb2ea8267429ea906258914895ffd65a5f20bb355";
+sha256 = "7081567e96254205df6a405063d5ad9a05aa03facbfd3753bf8cdb869c05ff18";
 };
 tesseract-data-swe = {
 version = "4.1.0-r2";
 filename = "tesseract-data-swe-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-swe-any" ];
-sha256 = "63f4a602eae35f284dc6b7e1964ee427ce7581b7cb874fb842a63d3472906483";
+sha256 = "3dbc81ad67d889866fa220ebf8f5d5d6e55288b81a1a03865510000bd4e97109";
 };
 tesseract-data-syr = {
 version = "4.1.0-r2";
 filename = "tesseract-data-syr-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-syr-any" ];
-sha256 = "dd52b58eba5592a5e31fac73cc52435d7ba36d1c3752c420c550290527871146";
+sha256 = "c1d2785ce4a5b5e8f3b8e0c7a6253ed5524145885b5c0ca5751e4a067dddbf05";
 };
 tesseract-data-tam = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tam-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tam-any" ];
-sha256 = "af3cf8be323010de4a927ea648d1533adf6bf472191ad68759c4e438ae033bac";
+sha256 = "0ee16d8c2c32434974d7b64e8a1515a217911a32cbe7c55eca2bc914c53c8813";
 };
 tesseract-data-tat = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tat-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tat-any" ];
-sha256 = "33f9f840519e21f13649bb9a22ec16859ed44b3b6c74974b91559b8a8f7cdcb2";
+sha256 = "822023006b108803ddd6ca87f25d4ecc108b7fe0b45caec56b0c21d968505b98";
 };
 tesseract-data-tel = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tel-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tel-any" ];
-sha256 = "86e22dba6321255f8f4d6cecac6b8d72ef8c12fc400fd5fe5d94d72d4d7bb06e";
+sha256 = "ed8819a7d0ca00c368537496b5b776da68903f811c587482f69aebf71db09851";
 };
 tesseract-data-tgk = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tgk-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tgk-any" ];
-sha256 = "98e0171a6011782c60d2ff4423fe86743550cd00b27fa95db4f62cdc52d8b2e3";
+sha256 = "a90e4808f8958ac31a3d6c84a8dde03057c2a05a92cb4ff2c5a5547c97735993";
 };
 tesseract-data-tgl = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tgl-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tgl-any" ];
-sha256 = "d6a6a641685e8f958f8d9e4aff7b123a6983aa82b8e4c7541622027bef3760f0";
+sha256 = "846b5e06087da87316404de5eb40c41676081574f44dfc2ef6379408f7f8a4f1";
 };
 tesseract-data-tha = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tha-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tha-any" ];
-sha256 = "66c891a8ad9165e8b667997e714882b5b3e2b4eb2546447a438eb8d42de51b7b";
+sha256 = "fba1b5c8202e5998d26baa7d44eefd5e9a4bee099a800ed5d7ee89c5aa470273";
 };
 tesseract-data-tir = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tir-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tir-any" ];
-sha256 = "f77c46a96af6aac138eb17dcd21f91c1378024e78e86facf2b13fa88c5ae1abe";
+sha256 = "7bb20d801d01ab585d88e5c4e753465e51d0ffec745d54bf4147221e7ec8a1bc";
 };
 tesseract-data-ton = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ton-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ton-any" ];
-sha256 = "dcb9800a24edc7fb4b7aa1dfe8f85f20bb9470f41719c5639900361508dbc3d7";
+sha256 = "0d18817a21a99b291fa49778150e25d585fb96685a699c706a4f7c22e56fd7fe";
 };
 tesseract-data-tur = {
 version = "4.1.0-r2";
 filename = "tesseract-data-tur-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-tur-any" ];
-sha256 = "db8150ae5af686eb3bb4c1020c6d70eeee8f053c350dc3836185c6d15a024d61";
+sha256 = "1e7dc4a56a18499dd7aa1882ff7901dd8cf1fe00783ca67274b73d5154db5413";
 };
 tesseract-data-uig = {
 version = "4.1.0-r2";
 filename = "tesseract-data-uig-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-uig-any" ];
-sha256 = "b13fdfc3517eb59135077e9111ba522a9d4ad9875de64d71a943ba658dfa4d38";
+sha256 = "dcaa4983b216ae27823c2ad1c309da8ade708d5ebb442b108d957f0f7d54f417";
 };
 tesseract-data-ukr = {
 version = "4.1.0-r2";
 filename = "tesseract-data-ukr-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-ukr-any" ];
-sha256 = "f8dbf561599501fc4bd83dbbe563d11217b0ec6b415cf91ca5678649802115f3";
+sha256 = "e52277ba35610dca8a66838794ca4a34c273e66e8f8f21bcea0302efff4a6ec6";
 };
 tesseract-data-urd = {
 version = "4.1.0-r2";
 filename = "tesseract-data-urd-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-urd-any" ];
-sha256 = "307ad29f8bc8bb4fd949d7de4e4f4e42b32905c5d67d35e47c33b9175c84af53";
+sha256 = "1f41ab486d46ebff0c57a3e25a478447e21e5698f3ff0160d7ac3300c353e730";
 };
 tesseract-data-uzb = {
 version = "4.1.0-r2";
 filename = "tesseract-data-uzb-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-uzb-any" ];
-sha256 = "2ae150a9006ba08b73092d23ba3d5adcdbf190f818f41b04f3fb54af76a5aa9c";
+sha256 = "5aa5f74c898e669fda443372bdb1e0a578246d45d10ee9e26d2849287e04231e";
 };
 tesseract-data-uzb_cyrl = {
 version = "4.1.0-r2";
 filename = "tesseract-data-uzb_cyrl-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-uzb_cyrl-any" ];
-sha256 = "1f3a1141b85ad3667e186b0fa957679568c88e2c57c537bb210b5140ed77dfc6";
+sha256 = "f174b8426d22e3afc050feb33280b9b24fa9215957519a9b91f88cd94e8e75ac";
 };
 tesseract-data-vie = {
 version = "4.1.0-r2";
 filename = "tesseract-data-vie-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-vie-any" ];
-sha256 = "0b9d7e90376967e34f9e73432f893ce9f02780c02af4265434c74376c6ead9ea";
+sha256 = "d2808592a338c4680cf60e034a7d4c6f5f5c104eae9fa345772f374cf73e94ba";
 };
 tesseract-data-yid = {
 version = "4.1.0-r2";
 filename = "tesseract-data-yid-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-yid-any" ];
-sha256 = "adf24d21054fd3446b1ee826ff370a18bebea6a66477d74af9bff29c4d248325";
+sha256 = "3bb5fb17b76041f6a81dbd2a679423ee086e78c340a860085c92aa6fa5369f63";
 };
 tesseract-data-yor = {
 version = "4.1.0-r2";
 filename = "tesseract-data-yor-4.1.0-r2.apk";
 depends = [ "libc" "tesseract" ];
 provides = [ "tesseract-data-yor-any" ];
-sha256 = "d479f7deb721ef553720f7c54d1b85a7bccd92982af975c80c2cb73e1c463626";
+sha256 = "8c710ae16f56592ea287fe7ee20606e20851ceea5b7322a1776a2df52b9168b4";
 };
 tgt = {
 version = "1.0.97-r1";
@@ -30034,7 +30034,7 @@ version = "2.4.9-r8";
 filename = "travelmate-2.4.9-r8.apk";
 depends = [ "ca-bundle" "curl" "iwinfo" "jshn" "jsonfilter" "libc" "rpcd" "rpcd-mod-rpcsys" ];
 provides = [ "travelmate-any" ];
-sha256 = "c834ea88e3caea075ceef9ce5b1bd72f1be296b565424b6b2217c576a44f6284";
+sha256 = "3e61c50f8684c6cf7574a4a9014529ce3d48deccaf6e45764ee788ce6fa556f1";
 };
 tree = {
 version = "2.3.1-r1";
@@ -30083,7 +30083,7 @@ version = "2026.12.21~cd95a7b4-r1";
 filename = "tvheadend-2026.12.21~cd95a7b4-r1.apk";
 depends = [ "libc" "libffi" "libiconv-full2" "libopenssl3" "libpcre2" "librt" "zlib" ];
 provides = [ "tvheadend-any" ];
-sha256 = "1d135e9433032ae745301ae4e75b461cc65b94fa46091406abfbb95b9117e863";
+sha256 = "374a0f3542fd9b3032af4a5fdaeeb12aaeaef78ccbde27847343779a1af408d2";
 };
 u2pnpd = {
 version = "0.5-r3";
@@ -30216,7 +30216,7 @@ version = "2025.09.23~7d9f3bee-r1";
 filename = "ufp-neigh-2025.09.23~7d9f3bee-r1.apk";
 depends = [ "libc" "ufp" ];
 provides = [ "ufp-neigh-any" ];
-sha256 = "f88e31a4ceb240233f62bb5eb2a944fe5df024c9719123f01bbe8ca5f342b104";
+sha256 = "d611aca1d97089af0204a3c805b2286240a609808d4aa1a57a8969df7f03c63c";
 };
 uhubctl = {
 version = "2.6.0-r1";
@@ -30524,7 +30524,7 @@ version = "1.0-r1";
 filename = "uvol-1.0-r1.apk";
 depends = [ "blockd" "libc" "ucode" "ucode-mod-fs" "ucode-mod-math" "ucode-mod-uci" ];
 provides = [ "uvol-any" ];
-sha256 = "40d09578c1aa6a6f4f13355f6b7cce461d6646562e3fe79ab8e1781a5507272a";
+sha256 = "3e4ad92bb90da2c36d3c071734f957aa80231c15afdb8bb5530b7a1bbff798ac";
 };
 uwsgi = {
 version = "2.0.30-r1";
@@ -30881,7 +30881,7 @@ version = "2.23-r1";
 filename = "which-2.23-r1.apk";
 depends = [ "libc" ];
 provides = [ "which-any" ];
-sha256 = "26d116b1170a9f1d263d28782c5f465b8319dd4ae265e4d30b896335b37e4460";
+sha256 = "8ac57715398466939a90ffbd089537c80c89a03eb170d518dff8accf2728c33d";
 };
 whiptail = {
 version = "0.52.24-r1";
@@ -30923,7 +30923,7 @@ version = "1.1.0-r0";
 filename = "wifischedule-1.1.0-r0.apk";
 depends = [ "libc" ];
 provides = [ "wifischedule-any" ];
-sha256 = "76cfd6dc97f6ee1542fed9efeb307bfd59b5dacf8e90e53127f75a2161c9b374";
+sha256 = "1ff99cbed693f5123163a791d66040b64021f1243ee0aa9176bd14886b7455e8";
 };
 wifitoggle = {
 version = "1-r6";
@@ -31280,7 +31280,7 @@ version = "2.3.24-r6";
 filename = "zile-2.3.24-r6.apk";
 depends = [ "libc" "libncursesw6" ];
 provides = [ "zile-any" ];
-sha256 = "caf3e90dc64572c908eff33399667710775c1e61eb2af80cde0b025a2f11bae2";
+sha256 = "591e0fcc74cb8960cc6de4e7346d360f572a6e61a0be71fe0091d5433707d967";
 };
 zipcmp = {
 version = "1.11.4-r1";
@@ -31700,84 +31700,84 @@ version = "2026f-r1";
 filename = "zoneinfo-africa-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-africa-any" ];
-sha256 = "3647dcb3ebaa69065b2a931c61882cadecd3d37b2ebedb9380cf1ceb49193d0a";
+sha256 = "f7cb2fae172d7317f1fe1a166f0a2c5f7133f0fdae156d835415d2373496172b";
 };
 zoneinfo-all = {
 version = "2026f-r1";
 filename = "zoneinfo-all-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-africa" "zoneinfo-america" "zoneinfo-asia" "zoneinfo-atlantic" "zoneinfo-australia-nz" "zoneinfo-core" "zoneinfo-europe" "zoneinfo-indian" "zoneinfo-pacific" "zoneinfo-poles" ];
 provides = [ "zoneinfo-all-any" ];
-sha256 = "b4fb7fff42f0efe54a3522563325dd96307f7f1ee04a8738000dc18a96b5b8ff";
+sha256 = "24d3c17cb34e7014522ef18dd92193cbd21145109e7e7e74c69ee104c856f4b1";
 };
 zoneinfo-america = {
 version = "2026f-r1";
 filename = "zoneinfo-america-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-america-any" "zoneinfo-northamerica" "zoneinfo-southamerica" ];
-sha256 = "e5a609d734b04c5245a88cb52a1e4bde225190394e72cd937d83bc4d19208a88";
+sha256 = "a1e03a59f8a4197adf87aa4ab13d6f666d02fa699a96c0c87b8bc535bb86ad61";
 };
 zoneinfo-asia = {
 version = "2026f-r1";
 filename = "zoneinfo-asia-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-asia-any" ];
-sha256 = "1a46e0bddb670d097b6febdbec168ba5ca692643d6bdcd95d81dc75809924856";
+sha256 = "85fcef144911c3490c5a145f10fb63f3781ec8988641fa39ce8d30160812187d";
 };
 zoneinfo-atlantic = {
 version = "2026f-r1";
 filename = "zoneinfo-atlantic-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-atlantic-any" ];
-sha256 = "c13d7d1a3f71ebe97a9e34badb6fa15bfc8748dc9e9000f57a58ff4d4a3554a6";
+sha256 = "1164b74c1820bec738fdfd52923c5589d7e7e958a2302aa274bac82104d4ac05";
 };
 zoneinfo-australia-nz = {
 version = "2026f-r1";
 filename = "zoneinfo-australia-nz-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-australia-nz-any" ];
-sha256 = "a4ec548ccea55b7c4e21606f7b461fb48cb1ed184bc9a7a100b2666fc4768060";
+sha256 = "a7ba21c8c5157b454880f70326205dd11270829bd863af81a67639277744c200";
 };
 zoneinfo-core = {
 version = "2026f-r1";
 filename = "zoneinfo-core-2026f-r1.apk";
 depends = [ "libc" ];
 provides = [ "zoneinfo-core-any" ];
-sha256 = "8873034e96c9adff503d780e749ebeef53d84ae4da94e415c69f81c00e51453c";
+sha256 = "276a8db84d551a533b3a4512d57066f9adb8f859478ee6a4999cbb37c687dcd3";
 };
 zoneinfo-europe = {
 version = "2026f-r1";
 filename = "zoneinfo-europe-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-europe-any" ];
-sha256 = "9fee1f0bbdc037c7feb6015a24ddce34d9d7962ce368b3cc697aaf53887e24be";
+sha256 = "b943e74038bfcc95255132d031016a1cf6da06fe6318e8687d8ecb5d39b8354a";
 };
 zoneinfo-indian = {
 version = "2026f-r1";
 filename = "zoneinfo-indian-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-india" "zoneinfo-indian-any" ];
-sha256 = "fb4d23dd606826ef57f2032310e7ee1b31f265b3f83ffeaef48c59dd985dd190";
+sha256 = "fb384ed60ff84e1fc360ce811154e32566f0f6047c809d651b7fb3cdaded899e";
 };
 zoneinfo-pacific = {
 version = "2026f-r1";
 filename = "zoneinfo-pacific-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-pacific-any" ];
-sha256 = "b2b172163a60b35766078c1695c31a096e8cfcade138a7a60a2de06df24abec2";
+sha256 = "79abfcfbb1e495df8dbc73cde28c3bd6f29166a55e1a8ad9b83233af927841de";
 };
 zoneinfo-poles = {
 version = "2026f-r1";
 filename = "zoneinfo-poles-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-poles-any" ];
-sha256 = "42e6feb61feca9a1ffb3015f4738b87f256fe7a7602fe027c9db995871358af3";
+sha256 = "83a17359cbdcefcb89dceef028871ca82b25490549a7004686a8e6705382fbdf";
 };
 zoneinfo-simple = {
 version = "2026f-r1";
 filename = "zoneinfo-simple-2026f-r1.apk";
 depends = [ "libc" "zoneinfo-core" ];
 provides = [ "zoneinfo-simple-any" ];
-sha256 = "a7b7a89acd32cb3af2ae3785ab0fc8f5e08b8686468aebb17fe404d39de8bc15";
+sha256 = "83ff4d7b0180125daed2cee84c1ad7d0cd306bc200864da205a315cda9e8caa0";
 };
 zsh = {
 version = "5.9.2-r1";

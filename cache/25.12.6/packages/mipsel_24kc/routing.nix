@@ -165,7 +165,7 @@ version = "21.1-r7";
 filename = "cjdns-tests-21.1-r7.apk";
 depends = [ "libc" "libpthread" "librt" ];
 provides = [ "cjdns-tests-any" ];
-sha256 = "e35f109e59589d275f12b855711f5d25cfb08584ceda5b02aba5f1f7b9cea2e2";
+sha256 = "67fb5267300344463dddd5549277fd32e70fc83793522d6efb868496df379489";
 };
 luci-app-cjdns = {
 version = "1.3-r9";
@@ -214,7 +214,7 @@ version = "2024.06.09~d72be9ad-r4";
 filename = "olsrd-2024.06.09~d72be9ad-r4.apk";
 depends = [ "ip6tables" "iptables" "libc" "libpthread" "libubus20251202" ];
 provides = [ "olsrd-any" ];
-sha256 = "490fd0c031984e433ec94bcfbbbc8c2f418e8fd0bb05ae994f2282dad0530849";
+sha256 = "165fcfcf5f0231e69d9a811cb57cfa0846620c29e7e5e4561de2d0411c76beb0";
 };
 olsrd-mod-arprefresh = {
 version = "2024.06.09~d72be9ad-r4";
